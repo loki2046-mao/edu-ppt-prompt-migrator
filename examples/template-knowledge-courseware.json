@@ -1,0 +1,73 @@
+{
+  "templateName": "知识科普课件迁移模板",
+  "sourceDeck": "knowledge-courseware-generic",
+  "defaultDomain": "knowledge",
+  "defaultSubject": "science",
+  "defaultRatio": "16:9",
+  "defaultResolution": "4K",
+  "defaultLanguage": "zh-CN",
+  "styleAnchor": "知识科普插画风、结构清晰、适合课堂展示",
+  "themeFamilyStyleAnchors": {
+    "nature-observation": "自然观察绘本风、生态场景、森林绿土壤棕雾蓝、清新科普感",
+    "astronomy": "科幻未来感、星云行星、深蓝紫黑银白、清晰科普视觉",
+    "science-principles": "科学可视化风、实验与现象结合、清晰结构、理性明快配色",
+    "general-knowledge": "知识科普插画风、结构清晰、适合课堂展示"
+  },
+  "themeFamilySceneWorlds": {
+    "nature-observation": "森林生态、自然栖息地、观察现场",
+    "astronomy": "宇宙星空、行星系统、太空环境",
+    "science-principles": "实验室、现象演示、结构可视化",
+    "general-knowledge": "清晰科普场景、知识展示空间"
+  },
+  "themeFamilyStylePrefixes": {
+    "nature-observation": "高审美自然观察与科普绘本插画风格，强调生态场景、自然细节、森林绿土壤棕雾蓝配色与清新科普感。画面适合植物、动物、恐龙、自然生态类知识演示幻灯片设计。不要出现真实照片质感。画面比例 {ratio}，4K及以上清晰度。",
+    "astronomy": "高审美宇宙科普与未来感插画风格，强调星云、行星、深蓝紫黑银白配色和清晰的空间层次。画面适合天文、太空、宇宙知识类演示幻灯片设计，兼顾震撼感与教学清晰度。不要出现真实照片质感。画面比例 {ratio}，4K及以上清晰度。",
+    "science-principles": "高审美科学可视化插画风格，强调实验感、现象演示、结构清晰、理性明快配色。画面适合物理、化学、科学原理类知识演示幻灯片设计。不要出现真实照片质感。画面比例 {ratio}，4K及以上清晰度。",
+    "general-knowledge": "高审美知识科普插画风格，强调结构清晰、信息层级明确、适合课堂展示。画面适合广义教育与知识主题的演示幻灯片设计。不要出现真实照片质感。画面比例 {ratio}，4K及以上清晰度。"
+  },
+  "stylePrefix": "高审美知识科普插画风格，强调结构清晰、适合课堂展示。画面比例 {ratio}，4K及以上清晰度。",
+  "globalStyleDNA": [
+    "知识科普课件风格，结构清晰，信息层级明确",
+    "每页只承载一个核心知识目标，避免拥挤",
+    "画面兼顾吸引力与讲解清晰度",
+    "统一使用适合课堂展示的色彩系统",
+    "所有页面必须使用中文提示词",
+    "所有页面必须明确要求4K及以上清晰度"
+  ],
+  "promptScaffold": {
+    "base": "为一页{subjectLabel}知识演示PPT生成高质量插画提示词，主题是“{topic}”，页面类型为“{pageType}”，页面角色为“{roleLabel}”，页面目标是“{intent}”。整体风格保持{styleText}，画面适合课堂展示和知识讲解，重点明确，构图完整，细节服务科普表达。",
+    "visualRules": [
+      "画面要体现明确的知识对象、分类关系、生态环境或原理结构",
+      "避免纯海报化空镜，保证知识表达可理解",
+      "适合学生或大众观看，避免压抑和无关装饰",
+      "明确要求4K及以上清晰度",
+      "如页面需要较多文字承载感，需强调文字区域清晰可读"
+    ],
+    "negativeConstraints": [
+      "避免杂乱背景",
+      "避免过多无关装饰",
+      "避免主体难以辨认",
+      "避免不适合课堂使用的恐怖或混乱表达"
+    ]
+  },
+  "pageRoleBlueprint": [
+    { "pageType": "A", "role": "cover", "label": "封面", "intent": "建立主题氛围并引出知识主题" },
+    { "pageType": "D", "role": "goal", "label": "学习目标", "intent": "展示本套知识课件的学习目标" },
+    { "pageType": "B", "role": "background", "label": "背景介绍", "intent": "介绍时间、环境、背景或基本概况" },
+    { "pageType": "B", "role": "overview", "label": "总体认识", "intent": "先总览本主题的核心结构" },
+    { "pageType": "C", "role": "core-1", "label": "重点对象一", "intent": "介绍第一个重点对象或知识点" },
+    { "pageType": "C", "role": "core-2", "label": "重点对象二", "intent": "介绍第二个重点对象或知识点" },
+    { "pageType": "C", "role": "core-3", "label": "重点对象三", "intent": "介绍第三个重点对象或知识点" },
+    { "pageType": "C", "role": "core-4", "label": "重点对象四", "intent": "介绍第四个重点对象或知识点" },
+    { "pageType": "B", "role": "comparison", "label": "对比观察", "intent": "对比不同对象或类别之间的差异" },
+    { "pageType": "B", "role": "mechanism", "label": "原理机制", "intent": "解释形成机制、运作方式或生态关系" },
+    { "pageType": "D", "role": "facts", "label": "知识卡片", "intent": "提炼关键事实与记忆点" },
+    { "pageType": "E", "role": "interaction", "label": "互动提问", "intent": "设计提问、讨论或观察任务" },
+    { "pageType": "F", "role": "summary", "label": "总结", "intent": "总结本主题的核心知识与结论" },
+    { "pageType": "D", "role": "extension", "label": "延伸阅读", "intent": "给出延伸问题、阅读或探索方向" }
+  ],
+  "subjectMappings": {
+    "science": "科学",
+    "general": "通用"
+  }
+}

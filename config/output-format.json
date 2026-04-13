@@ -1,0 +1,72 @@
+{
+  "_comment": "Kimi Code CLI 输出格式规范 - PPT Skill",
+  "version": "2.0",
+  "output_rules": {
+    "description": "每次输出的文件格式和目录结构规范",
+    "primary_formats": ["md", "pdf"],
+    "structure": {
+      "level_1": {
+        "name": "总文件夹",
+        "format": "YYYY-MM-DD-描述",
+        "example": "2026-03-05-批量生成5主题",
+        "content": "包含所有主题的子文件夹"
+      },
+      "level_2": {
+        "name": "主题文件夹",
+        "format": "序号-主题名称",
+        "example": "01-桃花源记-文言文",
+        "content": "每个主题独立成册",
+        "padding": 2
+      },
+      "level_3": {
+        "name": "主题文件",
+        "formats": ["md", "pdf"],
+        "required": ["md"],
+        "optional": ["pdf"],
+        "example": "桃花源记-文言文.md + 桃花源记-文言文.pdf"
+      }
+    }
+  },
+  "naming_conventions": {
+    "date_format": "%Y-%m-%d",
+    "separator": "-",
+    "numbering": "两位数序号(01, 02, ...)",
+    "encoding": "UTF-8"
+  },
+  "examples": {
+    "single_topic": {
+      "input": "生成《静夜思》PPT",
+      "output_structure": [
+        "2026-03-05-静夜思/",
+        "├── 静夜思.md",
+        "└── 静夜思.pdf"
+      ]
+    },
+    "multiple_topics": {
+      "input": "生成5个主题的PPT",
+      "output_structure": [
+        "2026-03-05-批量生成5主题/",
+        "├── 01-桃花源记-文言文/",
+        "│   ├── 桃花源记-文言文.md",
+        "│   └── 桃花源记-文言文.pdf",
+        "├── 02-数学-余数的概念/",
+        "│   ├── 数学-余数的概念.md",
+        "│   └── 数学-余数的概念.pdf",
+        "├── 03-英语-小熊猫与小浣熊/",
+        "│   ├── 英语-小熊猫与小浣熊.md",
+        "│   └── 英语-小熊猫与小浣熊.pdf",
+        "├── 04-历史-穿越回秦朝/",
+        "│   ├── 历史-穿越回秦朝.md",
+        "│   └── 历史-穿越回秦朝.pdf",
+        "└── 05-科学-黑洞的形成/",
+        "    ├── 科学-黑洞的形成.md",
+        "    └── 科学-黑洞的形成.pdf"
+      ]
+    }
+  },
+  "implementation": {
+    "note": "此规范为Kimi Code CLI的底层输出逻辑，每次输出必须遵循",
+    "created": "2026-03-05",
+    "priority": "high"
+  }
+}
