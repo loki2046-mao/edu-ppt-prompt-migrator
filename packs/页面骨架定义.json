@@ -1,0 +1,723 @@
+{
+  "_comment": "页面角色序列定义 - 根据不同的theme_family和topic_type提供正确的页面结构",
+  "version": "1.0",
+  "universalRoles": {
+    "cover": {
+      "code": "cover",
+      "label": "封面",
+      "labelAlt": ["课程封面", "主题封面"],
+      "pageType": "A",
+      "intent": "建立主题氛围并引出课程",
+      "applicableTo": ["all"]
+    },
+    "goal": {
+      "code": "goal",
+      "label": "学习目标",
+      "labelAlt": ["学习任务", "本课重点"],
+      "pageType": "D",
+      "intent": "展示本课学习目标与任务",
+      "applicableTo": ["all"]
+    },
+    "ending": {
+      "code": "ending",
+      "label": "封底",
+      "labelAlt": ["结束页", "课程小结"],
+      "pageType": "A",
+      "intent": "形成收束与余韵",
+      "applicableTo": ["all"]
+    },
+    "summary": {
+      "code": "summary",
+      "label": "知识总结",
+      "labelAlt": ["要点回顾", "知识梳理"],
+      "pageType": "F",
+      "intent": "总结核心知识并升华主题",
+      "applicableTo": ["all"]
+    },
+    "homework": {
+      "code": "homework",
+      "label": "课后任务",
+      "labelAlt": ["作业布置", "延伸练习"],
+      "pageType": "D",
+      "intent": "布置课后任务与延伸学习",
+      "applicableTo": ["all"]
+    },
+    "interaction": {
+      "code": "interaction",
+      "label": "互动环节",
+      "labelAlt": ["讨论思考", "实践活动"],
+      "pageType": "E",
+      "intent": "设计互动提问或实践活动",
+      "applicableTo": ["all"]
+    },
+    "extraReading": {
+      "code": "extraReading",
+      "label": "拓展阅读",
+      "labelAlt": ["延伸阅读", "相关知识"],
+      "pageType": "B",
+      "intent": "提供延伸阅读与相关知识",
+      "applicableTo": ["all"]
+    }
+  },
+  "subjectSpecificRoles": {
+    "chineseLiterature": {
+      "authorBackground": {
+        "code": "author-background",
+        "label": "作者与背景",
+        "labelAlt": ["作者简介", "创作背景"],
+        "pageType": "B",
+        "intent": "介绍作者生平、创作背景",
+        "applicableTo": ["language-learning"]
+      },
+      "textReading": {
+        "code": "text-reading",
+        "label": "课文呈现",
+        "labelAlt": ["文本朗读", "原文展示"],
+        "pageType": "C",
+        "intent": "用场景感呈现文本内容",
+        "applicableTo": ["language-learning"]
+      },
+      "vocabulary": {
+        "code": "vocabulary",
+        "label": "字词学习",
+        "labelAlt": ["生字学习", "词语积累"],
+        "pageType": "D",
+        "intent": "展示生字新词与记忆辅助",
+        "applicableTo": ["language-learning"]
+      },
+      "writingGuide": {
+        "code": "writing-guide",
+        "label": "书写指导",
+        "labelAlt": ["写字指导", "笔顺练习"],
+        "pageType": "D",
+        "intent": "展示书写方法与笔顺要点",
+        "applicableTo": ["language-learning"]
+      },
+      "textAnalysis": {
+        "code": "text-analysis",
+        "label": "文本分析",
+        "labelAlt": ["段落分析", "语言赏析"],
+        "pageType": "B",
+        "intent": "分析文本结构、修辞与写法",
+        "applicableTo": ["language-learning"]
+      },
+      "characterAnalysis": {
+        "code": "character-analysis",
+        "label": "人物分析",
+        "labelAlt": ["人物形象", "品质分析"],
+        "pageType": "B",
+        "intent": "分析人物的形象特点与精神品质",
+        "applicableTo": ["language-learning"]
+      },
+      "storyStart": {
+        "code": "story-start",
+        "label": "故事起因",
+        "labelAlt": ["开端"],
+        "pageType": "B",
+        "intent": "解释故事开端与伏笔",
+        "applicableTo": ["language-learning"]
+      },
+      "storyDevelopment": {
+        "code": "story-development",
+        "label": "故事发展",
+        "labelAlt": ["情节推进"],
+        "pageType": "B",
+        "intent": "解释情节发展与冲突升级",
+        "applicableTo": ["language-learning"]
+      },
+      "storyClimax": {
+        "code": "story-climax",
+        "label": "故事高潮",
+        "labelAlt": ["高潮"],
+        "pageType": "A",
+        "intent": "呈现最关键的戏剧性动作",
+        "applicableTo": ["language-learning"]
+      },
+      "storyResolution": {
+        "code": "story-resolution",
+        "label": "故事结局",
+        "labelAlt": ["结局"],
+        "pageType": "C",
+        "intent": "呈现危机解除与最终结果",
+        "applicableTo": ["language-learning"]
+      }
+    },
+    "math": {
+      "conceptIntro": {
+        "code": "concept-intro",
+        "label": "情境导入",
+        "labelAlt": ["概念引入", "问题情境"],
+        "pageType": "B",
+        "intent": "通过生活情境引入数学概念",
+        "applicableTo": ["math-thinking"]
+      },
+      "conceptDefinition": {
+        "code": "concept-definition",
+        "label": "概念定义",
+        "labelAlt": ["定义阐述", "概念精讲"],
+        "pageType": "D",
+        "intent": "给出精确的数学定义与表述",
+        "applicableTo": ["math-thinking"]
+      },
+      "formulaDerivation": {
+        "code": "formula-derivation",
+        "label": "公式推导",
+        "labelAlt": ["算理推导", "规律发现"],
+        "pageType": "B",
+        "intent": "展示公式或规律的推导过程",
+        "applicableTo": ["math-thinking"]
+      },
+      "exampleDemo": {
+        "code": "example-demo",
+        "label": "例题精讲",
+        "labelAlt": ["例题演示", "示范解答"],
+        "pageType": "B",
+        "intent": "展示标准解题步骤与方法",
+        "applicableTo": ["math-thinking"]
+      },
+      "visualRepresentation": {
+        "code": "visual-representation",
+        "label": "图形直观",
+        "labelAlt": ["数形结合", "可视化"],
+        "pageType": "C",
+        "intent": "用图形、图表展示数学关系",
+        "applicableTo": ["math-thinking"]
+      },
+      "commonMistakes": {
+        "code": "common-mistakes",
+        "label": "易错提醒",
+        "labelAlt": ["常见误区", "典型错误"],
+        "pageType": "E",
+        "intent": "指出常见错误与防范方法",
+        "applicableTo": ["math-thinking"]
+      },
+      "practiceExercise": {
+        "code": "practice-exercise",
+        "label": "巩固练习",
+        "labelAlt": ["分层练习", "变式训练"],
+        "pageType": "D",
+        "intent": "提供分层练习与巩固训练",
+        "applicableTo": ["math-thinking"]
+      }
+    },
+    "english": {
+      "vocabularyNew": {
+        "code": "vocabulary-new",
+        "label": "词汇学习",
+        "labelAlt": ["新词学习", "单词学习"],
+        "pageType": "B",
+        "intent": "学习新单词、短语与表达",
+        "applicableTo": ["language-learning"]
+      },
+      "pronunciation": {
+        "code": "pronunciation",
+        "label": "语音训练",
+        "labelAlt": ["发音指导", "语调练习"],
+        "pageType": "D",
+        "intent": "训练发音规则与语音语调",
+        "applicableTo": ["language-learning"]
+      },
+      "patternStructure": {
+        "code": "pattern-structure",
+        "label": "句型结构",
+        "labelAlt": ["语法结构", "句型框架"],
+        "pageType": "D",
+        "intent": "讲解核心句型与语法结构",
+        "applicableTo": ["language-learning"]
+      },
+      "dialogueScene": {
+        "code": "dialogue-scene",
+        "label": "对话情境",
+        "labelAlt": [ "交际场景"],
+        "pageType": "C",
+        "intent": "呈现真实交际场景与对话",
+        "applicableTo": ["language-learning"]
+      },
+      "listeningInput": {
+        "code": "listening-input",
+        "label": "听力输入",
+        "labelAlt": ["听力材料", "语音示范"],
+        "pageType": "C",
+        "intent": "提供听力材料与语音输入",
+        "applicableTo": ["language-learning"]
+      },
+      "culturalNote": {
+        "code": "cultural-note",
+        "label": "文化小贴士",
+        "labelAlt": ["文化注释", "背景知识"],
+        "pageType": "B",
+        "intent": "介绍相关文化背景知识",
+        "applicableTo": ["language-learning"]
+      }
+    },
+    "science": {
+      "phenomenon": {
+        "code": "phenomenon",
+        "label": "现象引入",
+        "labelAlt": ["自然现象", "实验现象"],
+        "pageType": "C",
+        "intent": "展示引入学习的自然或实验现象",
+        "applicableTo": ["science-principles"]
+      },
+      "questionHypothesis": {
+        "code": "question-hypothesis",
+        "label": "问题与假设",
+        "labelAlt": ["提出假设"],
+        "pageType": "E",
+        "intent": "引导学生提出问题与假设",
+        "applicableTo": ["science-principles"]
+      },
+      "experimentSetup": {
+        "code": "experiment-setup",
+        "label": "实验器材",
+        "labelAlt": ["实验装置"],
+        "pageType": "B",
+        "intent": "展示实验所需器材与装置",
+        "applicableTo": ["science-principles"]
+      },
+      "experimentProcedure": {
+        "code": "experiment-procedure",
+        "label": "实验步骤",
+        "labelAlt": ["操作流程", "操作演示"],
+        "pageType": "C",
+        "intent": "展示实验操作步骤与流程",
+        "applicableTo": ["science-principles"]
+      },
+      "experimentResult": {
+        "code": "experiment-result",
+        "label": "实验现象",
+        "labelAlt": ["实验结果", "数据记录"],
+        "pageType": "B",
+        "intent": "呈现实验现象与结果数据",
+        "applicableTo": ["science-principles"]
+      },
+      "principleExplanation": {
+        "code": "principle-explanation",
+        "label": "原理解释",
+        "labelAlt": ["科学原理", "机理解释"],
+        "pageType": "B",
+        "intent": "解释现象背后的科学原理",
+        "applicableTo": ["science-principles"]
+      },
+      "microscopicView": {
+        "code": "microscopic-view",
+        "label": "微观解释",
+        "labelAlt": ["微观世界"],
+        "pageType": "C",
+        "intent": "用微观视角解释现象本质",
+        "applicableTo": ["science-principles"]
+      },
+      "realWorldApplication": {
+        "code": "real-world-application",
+        "label": "生活应用",
+        "labelAlt": ["实际应用", "科技应用"],
+        "pageType": "B",
+        "intent": "展示科学原理在生活中的应用",
+        "applicableTo": ["science-principles"]
+      }
+    },
+    "history": {
+      "historicalContext": {
+        "code": "historical-context",
+        "label": "历史背景",
+        "labelAlt": ["时代背景", "社会环境"],
+        "pageType": "B",
+        "intent": "介绍时代背景与历史环境",
+        "applicableTo": ["historical-figures"]
+      },
+      "figureProfile": {
+        "code": "figure-profile",
+        "label": "人物简介",
+        "labelAlt": ["人物概述"],
+        "pageType": "B",
+        "intent": "介绍人物的基本信息与身份",
+        "applicableTo": ["historical-figures"]
+      },
+      "timeline": {
+        "code": "timeline",
+        "label": "生平时间线",
+        "labelAlt": ["时间轴"],
+        "pageType": "C",
+        "intent": "用时间线展示生平或事件进程",
+        "applicableTo": ["historical-figures"]
+      },
+      "keyEvents": {
+        "code": "key-events",
+        "label": "关键事件",
+        "labelAlt": ["重要经历", "历史事件"],
+        "pageType": "C",
+        "intent": "展示人物的关键经历或历史事件",
+        "applicableTo": ["historical-figures"]
+      },
+      "historicalImpact": {
+        "code": "historical-impact",
+        "label": "历史贡献",
+        "labelAlt": ["历史影响", "人物评价"],
+        "pageType": "B",
+        "intent": "分析历史贡献与深远影响",
+        "applicableTo": ["historical-figures"]
+      }
+    },
+    "nature": {
+      "classification": {
+        "code": "classification",
+        "label": "物种分类",
+        "labelAlt": ["分类介绍", "类型说明"],
+        "pageType": "B",
+        "intent": "介绍物种或知识的分类体系",
+        "applicableTo": ["nature-observation"]
+      },
+      "habitatEnvironment": {
+        "code": "habitat-environment",
+        "label": "栖息环境",
+        "labelAlt": ["生存环境", "地理分布"],
+        "pageType": "C",
+        "intent": "展示生物的生存环境与栖息地",
+        "applicableTo": ["nature-observation"]
+      },
+      "lifeCycle": {
+        "code": "life-cycle",
+        "label": "生长过程",
+        "labelAlt": ["生命周期", "演变过程"],
+        "pageType": "C",
+        "intent": "展示生长阶段与演变过程",
+        "applicableTo": ["nature-observation"]
+      },
+      "adaptation": {
+        "code": "adaptation",
+        "label": "适应特征",
+        "labelAlt": ["结构适应", "功能特征"],
+        "pageType": "B",
+        "intent": "解释生物的结构与功能适应",
+        "applicableTo": ["nature-observation"]
+      },
+      "ecosystem": {
+        "code": "ecosystem",
+        "label": "生态关系",
+        "labelAlt": ["生态系统", "食物链"],
+        "pageType": "C",
+        "intent": "展示生态关系与食物链",
+        "applicableTo": ["nature-observation"]
+      },
+      "observationGuide": {
+        "code": "observation-guide",
+        "label": "观察方法",
+        "labelAlt": ["观察指导", "观察要点"],
+        "pageType": "D",
+        "intent": "指导观察方法与要点",
+        "applicableTo": ["nature-observation"]
+      }
+    },
+    "sports": {
+      "sportIntro": {
+        "code": "sport-intro",
+        "label": "项目简介",
+        "labelAlt": ["运动简介"],
+        "pageType": "B",
+        "intent": "介绍运动项目的起源与特点",
+        "applicableTo": ["sports-skills"]
+      },
+      "rules": {
+        "code": "rules",
+        "label": "基本规则",
+        "labelAlt": ["比赛规则", "裁判法"],
+        "pageType": "D",
+        "intent": "讲解基本规则与裁判方法",
+        "applicableTo": ["sports-skills"]
+      },
+      "safetyNotes": {
+        "code": "safety-notes",
+        "label": "安全须知",
+        "labelAlt": [ "注意事项"],
+        "pageType": "E",
+        "intent": "强调安全事项与防护要点",
+        "applicableTo": ["sports-skills"]
+      },
+      "skillsBreakdown": {
+        "code": "skills-breakdown",
+        "label": "技术分解",
+        "labelAlt": ["动作分解"],
+        "pageType": "C",
+        "intent": "分解动作要领与技术细节",
+        "applicableTo": ["sports-skills"]
+      },
+      "movementDemo": {
+        "code": "movement-demo",
+        "label": "动作示范",
+        "labelAlt": ["标准动作"],
+        "pageType": "C",
+        "intent": "展示标准动作与技术示范",
+        "applicableTo": ["sports-skills"]
+      },
+      "trainingDrills": {
+        "code": "training-drills",
+        "label": "练习方法",
+        "labelAlt": ["训练方法"],
+        "pageType": "D",
+        "intent": "介绍练习方法与训练步骤",
+        "applicableTo": ["sports-skills"]
+      },
+      "tacticalAwareness": {
+        "code": "tactical-awareness",
+        "label": "战术意识",
+        "labelAlt": ["战术配合"],
+        "pageType": "B",
+        "intent": "讲解战术意识与配合方法",
+        "applicableTo": ["sports-skills"]
+      }
+    }
+  },
+  "sequences": {
+    "chinese-story": {
+      "name": "语文课文故事类",
+      "themeFamily": "language-learning",
+      "subject": "chinese",
+      "topicTypes": ["story"],
+      "defaultPages": 20,
+      "roles": [
+        { "role": "cover", "type": "A" },
+        { "role": "goal", "type": "D" },
+        { "role": "authorBackground", "type": "B" },
+        { "role": "textReading", "type": "C", "label": "课文呈现（上）" },
+        { "role": "textReading", "type": "C", "label": "课文呈现（下）" },
+        { "role": "storyStart", "type": "B" },
+        { "role": "storyDevelopment", "type": "B" },
+        { "role": "storyClimax", "type": "A" },
+        { "role": "storyResolution", "type": "C" },
+        { "role": "vocabulary", "type": "D", "label": "字词学习（一）" },
+        { "role": "vocabulary", "type": "D", "label": "字词学习（二）" },
+        { "role": "writingGuide", "type": "D" },
+        { "role": "characterAnalysis", "type": "B" },
+        { "role": "textAnalysis", "type": "B" },
+        { "role": "interaction", "type": "E", "label": "思考讨论" },
+        { "role": "comparison", "type": "B", "label": "对比思考" },
+        { "role": "summary", "type": "F", "label": "主题总结" },
+        { "role": "homework", "type": "D" },
+        { "role": "extraReading", "type": "B" },
+        { "role": "ending", "type": "A" }
+      ]
+    },
+    "chinese-poem": {
+      "name": "语文古诗词类",
+      "themeFamily": "language-learning",
+      "subject": "chinese",
+      "topicTypes": ["poem"],
+      "defaultPages": 12,
+      "roles": [
+        { "role": "cover", "type": "A" },
+        { "role": "goal", "type": "D" },
+        { "role": "authorBackground", "type": "B", "label": "诗人简介" },
+        { "role": "historicalContext", "subject": "history", "type": "B", "label": "创作背景" },
+        { "role": "textReading", "type": "C", "label": "原诗呈现" },
+        { "role": "vocabulary", "type": "D", "label": "字词释义" },
+        { "role": "textAnalysis", "type": "C", "label": "诗句解读" },
+        { "role": "visualRepresentation", "subject": "math", "type": "C", "label": "意境想象" },
+        { "role": "interaction", "type": "E", "label": "赏析讨论" },
+        { "role": "summary", "type": "F", "label": "主旨情感" },
+        { "role": "homework", "type": "D", "label": "背诵默写" },
+        { "role": "ending", "type": "A" }
+      ]
+    },
+    "math-concept": {
+      "name": "数学概念课类",
+      "themeFamily": "math-thinking",
+      "subject": "math",
+      "topicTypes": ["concept", "process"],
+      "defaultPages": 14,
+      "roles": [
+        { "role": "cover", "type": "A" },
+        { "role": "goal", "type": "D" },
+        { "role": "conceptIntro", "type": "B" },
+        { "role": "conceptDefinition", "type": "D" },
+        { "role": "visualRepresentation", "type": "C" },
+        { "role": "formulaDerivation", "type": "B" },
+        { "role": "exampleDemo", "type": "B", "label": "例题精讲" },
+        { "role": "exampleDemo", "type": "B", "label": "变式练习" },
+        { "role": "commonMistakes", "type": "E" },
+        { "role": "interaction", "type": "E", "label": "探究活动" },
+        { "role": "practiceExercise", "type": "D" },
+        { "role": "summary", "type": "F" },
+        { "role": "homework", "type": "D" },
+        { "role": "ending", "type": "A" }
+      ]
+    },
+    "english-language": {
+      "name": "英语语言课类",
+      "themeFamily": "language-learning",
+      "subject": "english",
+      "topicTypes": ["concept", "dialogue", "scene-based"],
+      "defaultPages": 14,
+      "roles": [
+        { "role": "cover", "type": "A" },
+        { "role": "goal", "type": "D" },
+        { "role": "vocabularyNew", "type": "B" },
+        { "role": "pronunciation", "type": "D" },
+        { "role": "patternStructure", "type": "D" },
+        { "role": "dialogueScene", "type": "C", "label": "对话情境（一）" },
+        { "role": "dialogueScene", "type": "C", "label": "对话情境（二）" },
+        { "role": "listeningInput", "type": "C" },
+        { "role": "interaction", "type": "E", "label": "角色扮演" },
+        { "role": "culturalNote", "type": "B" },
+        { "role": "practiceExercise", "type": "D" },
+        { "role": "summary", "type": "F" },
+        { "role": "homework", "type": "D" },
+        { "role": "ending", "type": "A" }
+      ]
+    },
+    "science-experiment": {
+      "name": "科学实验课类",
+      "themeFamily": "science-principles",
+      "subject": "science",
+      "topicTypes": ["process", "experiment"],
+      "defaultPages": 15,
+      "roles": [
+        { "role": "cover", "type": "A" },
+        { "role": "goal", "type": "D" },
+        { "role": "phenomenon", "type": "C" },
+        { "role": "questionHypothesis", "type": "E" },
+        { "role": "experimentSetup", "type": "B" },
+        { "role": "experimentProcedure", "type": "C", "label": "实验步骤" },
+        { "role": "experimentProcedure", "type": "C", "label": "操作演示" },
+        { "role": "experimentResult", "type": "B" },
+        { "role": "principleExplanation", "type": "B" },
+        { "role": "microscopicView", "type": "C" },
+        { "role": "realWorldApplication", "type": "B" },
+        { "role": "interaction", "type": "E", "label": "讨论拓展" },
+        { "role": "summary", "type": "F" },
+        { "role": "homework", "type": "D", "label": "实验报告" },
+        { "role": "ending", "type": "A" }
+      ]
+    },
+    "historical-figure": {
+      "name": "历史/人物传记类",
+      "themeFamily": "historical-figures",
+      "subject": "history",
+      "topicTypes": ["biography"],
+      "defaultPages": 16,
+      "roles": [
+        { "role": "cover", "type": "A" },
+        { "role": "goal", "type": "D" },
+        { "role": "historicalContext", "type": "B", "label": "时代背景" },
+        { "role": "figureProfile", "type": "B" },
+        { "role": "timeline", "type": "C" },
+        { "role": "keyEvents", "type": "C", "label": "早年经历" },
+        { "role": "keyEvents", "type": "C", "label": "关键事件（一）" },
+        { "role": "keyEvents", "type": "C", "label": "关键事件（二）" },
+        { "role": "keyEvents", "type": "C", "label": "关键事件（三）" },
+        { "role": "characterAnalysis", "subject": "chinese", "type": "B", "label": "人物品质" },
+        { "role": "comparison", "type": "B" },
+        { "role": "historicalImpact", "type": "B" },
+        { "role": "interaction", "type": "E", "label": "评价讨论" },
+        { "role": "summary", "type": "F", "label": "人物评价" },
+        { "role": "extraReading", "type": "B" },
+        { "role": "ending", "type": "A" }
+      ]
+    },
+    "nature-observation": {
+      "name": "自然/生物观察类",
+      "themeFamily": "nature-observation",
+      "subject": "science",
+      "topicTypes": ["classification", "process", "case-study"],
+      "defaultPages": 14,
+      "roles": [
+        { "role": "cover", "type": "A" },
+        { "role": "goal", "type": "D" },
+        { "role": "classification", "type": "B" },
+        { "role": "habitatEnvironment", "type": "C" },
+        { "role": "visualRepresentation", "subject": "math", "type": "C", "label": "外形特征" },
+        { "role": "lifeCycle", "type": "C" },
+        { "role": "adaptation", "type": "B" },
+        { "role": "ecosystem", "type": "C" },
+        { "role": "observationGuide", "type": "D" },
+        { "role": "interaction", "type": "E", "label": "观察实践" },
+        { "role": "realWorldApplication", "subject": "science", "type": "B", "label": "保护意义" },
+        { "role": "summary", "type": "F" },
+        { "role": "homework", "type": "D", "label": "观察记录" },
+        { "role": "ending", "type": "A" }
+      ]
+    },
+    "sports-skills": {
+      "name": "体育运动技能类",
+      "themeFamily": "sports-skills",
+      "subject": "pe",
+      "topicTypes": ["process"],
+      "defaultPages": 15,
+      "roles": [
+        { "role": "cover", "type": "A" },
+        { "role": "goal", "type": "D" },
+        { "role": "sportIntro", "type": "B" },
+        { "role": "rules", "type": "D" },
+        { "role": "safetyNotes", "type": "E" },
+        { "role": "skillsBreakdown", "type": "C", "label": "技术分解（一）" },
+        { "role": "skillsBreakdown", "type": "C", "label": "技术分解（二）" },
+        { "role": "movementDemo", "type": "C" },
+        { "role": "commonMistakes", "subject": "math", "type": "B", "label": "常见错误" },
+        { "role": "trainingDrills", "type": "D" },
+        { "role": "tacticalAwareness", "type": "B" },
+        { "role": "interaction", "type": "E", "label": "实践练习" },
+        { "role": "summary", "type": "F" },
+        { "role": "homework", "type": "D" },
+        { "role": "ending", "type": "A" }
+      ]
+    }
+  },
+  "selectionRules": {
+    "_comment": "动态选择规则 - 用于程序自动判断使用哪个序列",
+    "rules": [
+      {
+        "condition": {
+          "themeFamily": "language-learning",
+          "subject": "chinese",
+          "topicType": "story"
+        },
+        "useSequence": "chinese-story"
+      },
+      {
+        "condition": {
+          "themeFamily": "language-learning",
+          "subject": "chinese",
+          "topicType": "poem"
+        },
+        "useSequence": "chinese-poem"
+      },
+      {
+        "condition": {
+          "themeFamily": "language-learning",
+          "subject": "english"
+        },
+        "useSequence": "english-language"
+      },
+      {
+        "condition": {
+          "themeFamily": "math-thinking"
+        },
+        "useSequence": "math-concept"
+      },
+      {
+        "condition": {
+          "themeFamily": "science-principles",
+          "topicType": "process"
+        },
+        "useSequence": "science-experiment"
+      },
+      {
+        "condition": {
+          "themeFamily": "historical-figures"
+        },
+        "useSequence": "historical-figure"
+      },
+      {
+        "condition": {
+          "themeFamily": "nature-observation"
+        },
+        "useSequence": "nature-observation"
+      },
+      {
+        "condition": {
+          "themeFamily": "sports-skills"
+        },
+        "useSequence": "sports-skills"
+      }
+    ]
+  }
+}

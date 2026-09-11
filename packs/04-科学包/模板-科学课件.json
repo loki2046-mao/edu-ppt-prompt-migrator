@@ -1,0 +1,79 @@
+{
+  "templateName": "科学课件迁移模板",
+  "sourceDeck": "通用科学课件",
+  "defaultDomain": "education",
+  "defaultSubject": "science",
+  "defaultRatio": "16:9",
+  "defaultResolution": "4K",
+  "defaultLanguage": "zh-CN",
+  "styleAnchor": "科学可视化课件风格、实验与现象结合、清晰结构、理性明快配色",
+  "themeFamilyStyleAnchors": {
+    "science-principles": "科学可视化课件风格、实验与现象结合、清晰结构、理性明快配色",
+    "nature-observation": "自然观察绘本风、生态场景、森林绿土壤棕雾蓝、清新科普感",
+    "astronomy": "科幻未来感、星云行星、深蓝紫黑银白、清晰科普视觉",
+    "general-knowledge": "知识科普插画风、结构清晰、适合课堂展示"
+  },
+  "themeFamilySceneWorlds": {
+    "science-principles": "实验室、现象演示、结构可视化",
+    "nature-observation": "森林生态、自然栖息地、观察现场",
+    "astronomy": "宇宙星空、行星系统、太空环境",
+    "general-knowledge": "清晰科普场景、知识展示空间"
+  },
+  "themeFamilyStylePrefixes": {
+    "science-principles": "高审美科学可视化插画风格，强调实验感、现象演示、结构清晰、理性明快配色。画面适合物理、化学、科学原理类教学演示幻灯片设计，既有知识感也有视觉吸引力。不要出现真实照片质感。画面比例 {ratio}，4K及以上清晰度。",
+    "nature-observation": "高审美自然观察与科普绘本插画风格，强调生态场景、自然细节、森林绿土壤棕雾蓝配色与清新科普感。画面适合植物、动物、恐龙、自然生态类知识演示幻灯片设计。不要出现真实照片质感。画面比例 {ratio}，4K及以上清晰度。",
+    "astronomy": "高审美宇宙科普与未来感插画风格，强调星云、行星、深蓝紫黑银白配色和清晰的空间层次。画面适合天文、太空、宇宙知识类演示幻灯片设计，兼顾震撼感与教学清晰度。不要出现真实照片质感。画面比例 {ratio}，4K及以上清晰度。",
+    "general-knowledge": "高审美知识科普插画风格，强调结构清晰、信息层级明确、适合课堂展示。画面适合广义教育与知识主题的演示幻灯片设计。不要出现真实照片质感。画面比例 {ratio}，4K及以上清晰度。"
+  },
+  "stylePrefix": "高审美科学可视化插画风格，强调实验感、现象演示、结构清晰、理性明快配色。画面适合物理、化学、科学原理类教学演示幻灯片设计，既有知识感也有视觉吸引力。不要出现真实照片质感。画面比例 {ratio}，4K及以上清晰度。",
+  "globalStyleDNA": [
+    "儿童教育课件风格，画面清晰，信息层级明确",
+    "每页只承载一个核心教学意图，避免画面拥挤",
+    "主体突出，适合 PPT 课件视觉呈现",
+    "统一使用温和、可读、课堂友好的色彩系统",
+    "所有页面必须使用中文提示词",
+    "所有页面必须明确要求4K及以上清晰度",
+    "科学可视化与实验场景结合，强调观察与发现"
+  ],
+  "promptScaffold": {
+    "base": "为一页{subjectLabel}PPT课件生成高质量插画提示词，主题是\"{topic}\"，页面类型为\"{pageType}\"，页面角色为\"{roleLabel}\"，页面目标是\"{intent}\"。整体风格保持{styleText}，画面适合课堂展示，重点内容明确，主体突出，构图完整，细节服务教学表达。",
+    "visualRules": [
+      "画面要体现明确的科学场景或知识表达",
+      "避免纯海报化空镜，保证内容和教学动作可理解",
+      "适合儿童或学生观看，避免压抑和过暗氛围",
+      "明确要求4K及以上清晰度",
+      "如页面需要较多文字承载感，需强调文字区域清晰可读",
+      "实验场景要展示安全、规范的实验环境"
+    ],
+    "negativeConstraints": [
+      "避免杂乱背景",
+      "避免过多无关装饰",
+      "避免难以辨认的主体",
+      "避免不适合课堂使用的惊悚或成人化表达",
+      "避免不安全的实验操作展示"
+    ]
+  },
+  "pageRoleBlueprint": [
+    { "pageType": "A", "role": "cover", "label": "封面", "intent": "建立主题氛围并引出课程" },
+    { "pageType": "D", "role": "goal", "label": "学习目标", "intent": "展示本课学习目标与任务" },
+    { "pageType": "B", "role": "phenomenon", "label": "现象引入", "intent": "展示科学现象引发好奇" },
+    { "pageType": "C", "role": "observation", "label": "观察探究", "intent": "引导学生观察科学现象" },
+    { "pageType": "B", "role": "concept-1", "label": "核心概念一", "intent": "讲解第一个核心科学概念" },
+    { "pageType": "B", "role": "concept-2", "label": "核心概念二", "intent": "讲解第二个核心科学概念" },
+    { "pageType": "C", "role": "experiment", "label": "实验演示", "intent": "展示科学实验过程" },
+    { "pageType": "B", "role": "application", "label": "生活应用", "intent": "展示科学在生活中的应用" },
+    { "pageType": "D", "role": "key-points", "label": "要点梳理", "intent": "梳理本课核心知识点" },
+    { "pageType": "E", "role": "brainstorm", "label": "开动脑筋", "intent": "设计互动提问与发散思考" },
+    { "pageType": "F", "role": "lesson-summary", "label": "道理总结", "intent": "提炼核心道理并升华主题" },
+    { "pageType": "D", "role": "homework", "label": "课后作业", "intent": "布置课后任务与练习" },
+    { "pageType": "B", "role": "extra-reading", "label": "拓展阅读", "intent": "提供延伸阅读与相关知识" },
+    { "pageType": "A", "role": "ending", "label": "封底", "intent": "形成收束与余韵" }
+  ],
+  "subjectMappings": {
+    "science": "科学",
+    "physics": "物理",
+    "chemistry": "化学",
+    "biology": "生物",
+    "general": "通用"
+  }
+}

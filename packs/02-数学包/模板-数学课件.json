@@ -1,0 +1,73 @@
+{
+  "templateName": "数学课件迁移模板",
+  "sourceDeck": "math-courseware-generic",
+  "defaultDomain": "education",
+  "defaultSubject": "math",
+  "defaultRatio": "16:9",
+  "defaultResolution": "4K",
+  "defaultLanguage": "zh-CN",
+  "styleAnchor": "极简几何风、图形化表达、清晰结构、蓝白橙教学色系",
+  "themeFamilyStyleAnchors": {
+    "math-thinking": "极简几何风、图形化表达、清晰结构、蓝白橙教学色系",
+    "science-principles": "科学可视化风、结构清晰、理性明快配色",
+    "general-knowledge": "知识结构图解风、清晰展示、课堂友好"
+  },
+  "themeFamilySceneWorlds": {
+    "math-thinking": "几何图形、坐标网格、课堂教具、生活化数学场景",
+    "science-principles": "实验演示、结构图示、现象说明",
+    "general-knowledge": "图解信息空间、知识展示场景"
+  },
+  "themeFamilyStylePrefixes": {
+    "math-thinking": "高审美数学课件插画与信息图融合风格，强调极简几何、图形化表达、结构清晰、蓝白橙教学色系。画面适合数学概念、算理、规律、坐标、应用题等教学演示幻灯片设计，视觉理性、清楚、易读。不要出现真实照片质感。画面比例 {ratio}，4K及以上清晰度。",
+    "science-principles": "高审美科学可视化插画风格，强调实验感、结构清晰、理性配色。画面适合原理讲解和步骤演示类教学演示幻灯片设计。不要出现真实照片质感。画面比例 {ratio}，4K及以上清晰度。",
+    "general-knowledge": "高审美知识图解插画风格，强调结构清晰、课堂友好、适合演示幻灯片设计。不要出现真实照片质感。画面比例 {ratio}，4K及以上清晰度。"
+  },
+  "stylePrefix": "高审美数学课件插画与信息图融合风格，强调极简几何、图形化表达、结构清晰、蓝白橙教学色系。画面适合教学演示幻灯片设计。不要出现真实照片质感。画面比例 {ratio}，4K及以上清晰度。",
+  "globalStyleDNA": [
+    "数学课件风格，结构清晰，信息层级明确",
+    "每页只承载一个核心算理或知识目标，避免拥挤",
+    "图形、数字、模型要清楚可辨",
+    "统一使用理性、易读、课堂友好的色彩系统",
+    "所有页面必须使用中文提示词",
+    "所有页面必须明确要求4K及以上清晰度"
+  ],
+  "promptScaffold": {
+    "base": "为一页{subjectLabel}PPT课件生成高质量插画提示词，主题是“{topic}”，页面类型为“{pageType}”，页面角色为“{roleLabel}”，页面目标是“{intent}”。整体风格保持{styleText}，画面适合课堂展示，结构清晰，重点明确，便于讲解和板书式表达。",
+    "visualRules": [
+      "画面要体现数学概念、算理、图形或步骤的清晰表达",
+      "避免纯海报化空镜，保证知识表达可理解",
+      "适合学生观看，避免花哨和无关装饰",
+      "明确要求4K及以上清晰度",
+      "如页面需要较多文字承载感，需强调文字区域清晰可读"
+    ],
+    "negativeConstraints": [
+      "避免杂乱背景",
+      "避免过多装饰",
+      "避免难以辨认的图形和数字",
+      "避免不适合课堂的夸张视觉噪音"
+    ]
+  },
+  "pageRoleBlueprint": [
+    { "pageType": "A", "role": "cover", "label": "封面", "intent": "建立主题氛围并引出本课" },
+    { "pageType": "D", "role": "goal", "label": "学习目标", "intent": "展示本课学习目标与任务" },
+    { "pageType": "B", "role": "lesson-context", "label": "情境导入", "intent": "通过生活情境引出数学问题" },
+    { "pageType": "D", "role": "concept-1", "label": "核心概念一", "intent": "解释第一个核心概念或算理" },
+    { "pageType": "D", "role": "concept-2", "label": "核心概念二", "intent": "解释第二个核心概念或算理" },
+    { "pageType": "B", "role": "visual-model", "label": "图形模型", "intent": "用图形、表格或模型辅助理解" },
+    { "pageType": "B", "role": "worked-example-1", "label": "例题讲解一", "intent": "展示第一道例题的思路与步骤" },
+    { "pageType": "B", "role": "worked-example-2", "label": "例题讲解二", "intent": "展示第二道例题的思路与步骤" },
+    { "pageType": "D", "role": "common-mistake", "label": "易错提醒", "intent": "指出常见错误与纠正方法" },
+    { "pageType": "E", "role": "interaction", "label": "互动思考", "intent": "设计提问、练习或课堂互动" },
+    { "pageType": "D", "role": "practice-1", "label": "练习一", "intent": "提供基础练习与巩固" },
+    { "pageType": "D", "role": "practice-2", "label": "练习二", "intent": "提供拓展练习与变式" },
+    { "pageType": "B", "role": "comparison", "label": "对比归纳", "intent": "对比不同方法或不同情况" },
+    { "pageType": "F", "role": "summary", "label": "课堂小结", "intent": "总结本课重点与方法" },
+    { "pageType": "D", "role": "homework", "label": "课后作业", "intent": "布置练习与课后任务" },
+    { "pageType": "A", "role": "ending", "label": "封底", "intent": "形成收束与结束感" }
+  ],
+  "subjectMappings": {
+    "math": "数学",
+    "science": "科学",
+    "general": "通用"
+  }
+}

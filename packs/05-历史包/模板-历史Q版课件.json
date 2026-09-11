@@ -1,0 +1,78 @@
+{
+  "templateName": "历史人物Q版古风课件模板",
+  "sourceDeck": "historical-figure-qcute-generic",
+  "defaultDomain": "knowledge",
+  "defaultSubject": "general",
+  "defaultRatio": "16:9",
+  "defaultResolution": "4K",
+  "defaultLanguage": "zh-CN",
+  "styleAnchor": "Q版古风插画、历史人物传记、朝代氛围、课堂讲述感",
+  "themeFamilyStyleAnchors": {
+    "historical-figures": "Q版古风插画、历史人物传记、朝代氛围、课堂讲述感",
+    "knowledge-humanities": "人文历史插画、古典审美、清晰叙事层次"
+  },
+  "themeFamilySceneWorlds": {
+    "historical-figures": "宫廷、城池、书房、战场、巡游、山河风貌",
+    "knowledge-humanities": "古代人文空间、卷轴、器物、历史场景"
+  },
+  "themeFamilyStylePrefixes": {
+    "historical-figures": "高审美Q版古风历史人物插画风格，强调人物可爱化但不幼稚，保留朝代气质、宫廷与时代环境细节、清晰叙事层次和适合课堂讲述的视觉秩序。画面需有历史感、故事感和统一的朝代审美，不要出现现代照片质感。画面比例 {ratio}，4K及以上清晰度。",
+    "knowledge-humanities": "高审美古风人文历史插画风格，强调古典审美、历史讲述感、清晰构图与适合课堂展示的版面留白。画面比例 {ratio}，4K及以上清晰度。"
+  },
+  "stylePrefix": "高审美Q版古风历史人物插画风格，强调历史感、故事感、人物可爱化与课堂展示友好度。画面比例 {ratio}，4K及以上清晰度。",
+  "globalStyleDNA": [
+    "历史人物课件风格，叙事清晰，信息层级明确",
+    "人物必须保持Q版古风统一设定，不要在单套内频繁变脸变服饰逻辑",
+    "涉及帝王、名将、权臣等特定历史对象时，必须优先保证朝代、服饰、发式、器物和礼制线索基本符合史实",
+    "每页只承载一个核心人物阶段、事件或品质主题，避免拥挤",
+    "朝代气质、服饰、器物和建筑语汇要统一",
+    "所有页面必须使用中文提示词",
+    "所有页面必须明确要求4K及以上清晰度"
+  ],
+  "promptScaffold": {
+    "base": "为一页{subjectLabel}历史人物PPT生成高质量插画提示词，主题是“{topic}”，页面类型为“{pageType}”，页面角色为“{roleLabel}”，页面目标是“{intent}”。整体风格保持{styleText}，画面适合课堂展示和人物故事讲述，重点明确，构图完整，细节服务历史叙事。",
+    "visualRules": [
+      "画面要体现明确的人物阶段、事件背景、朝代气质和场景线索",
+      "Q版人物要稳定统一，避免每页都像换了一个角色",
+      "历史人物必须优先符合史实，不可混入其他朝代发式、冠饰、服装和礼制符号",
+      "避免纯海报化空镜，保证历史叙事和教学表达可理解",
+      "明确要求4K及以上清晰度",
+      "如页面需要较多文字承载感，需强调文字区域清晰可读"
+    ],
+    "negativeConstraints": [
+      "避免杂乱背景",
+      "避免现代物品或现代服饰",
+      "避免跨朝代服饰和错误发式",
+      "避免把清代人物画成非剃发留辫形象",
+      "避免主体难以辨认",
+      "避免同套内色彩体系突然跳脱"
+    ]
+  },
+  "pageRoleBlueprint": [
+    { "pageType": "A", "role": "cover", "label": "封面", "intent": "建立人物主题与朝代氛围" },
+    { "pageType": "D", "role": "goal", "label": "学习目标", "intent": "展示本套人物课件的学习目标" },
+    { "pageType": "B", "role": "era-context", "label": "时代背景", "intent": "介绍人物所处时代和历史环境" },
+    { "pageType": "B", "role": "identity", "label": "人物登场", "intent": "介绍人物身份、称号和基本印象" },
+    { "pageType": "C", "role": "youth", "label": "少年时期", "intent": "展示人物早年经历和性格线索" },
+    { "pageType": "C", "role": "rise", "label": "崛起阶段", "intent": "展示人物走向权力中心的关键阶段" },
+    { "pageType": "C", "role": "turning-point", "label": "关键转折", "intent": "展示改变人物命运的重要事件" },
+    { "pageType": "C", "role": "major-event-1", "label": "重要事件一", "intent": "讲述第一件代表性历史事件" },
+    { "pageType": "C", "role": "major-event-2", "label": "重要事件二", "intent": "讲述第二件代表性历史事件" },
+    { "pageType": "B", "role": "governance", "label": "治国举措", "intent": "介绍人物在政治、军事或制度上的主要举措" },
+    { "pageType": "B", "role": "achievement", "label": "历史成就", "intent": "总结人物最重要的历史贡献" },
+    { "pageType": "B", "role": "controversy", "label": "争议与另一面", "intent": "呈现人物复杂性和历史争议" },
+    { "pageType": "D", "role": "personality", "label": "人物性格", "intent": "提炼人物的典型性格与气质" },
+    { "pageType": "E", "role": "interaction", "label": "互动思考", "intent": "提出关于人物评价或历史选择的讨论问题" },
+    { "pageType": "B", "role": "artifact", "label": "文物与符号", "intent": "通过相关器物、建筑或符号强化人物记忆" },
+    { "pageType": "B", "role": "comparison", "label": "历史对照", "intent": "把人物与同时代或相近人物做比较" },
+    { "pageType": "F", "role": "summary", "label": "课堂小结", "intent": "总结人物的一生、成就和历史评价" },
+    { "pageType": "D", "role": "memory", "label": "记忆卡片", "intent": "提炼可快速记忆的时间、称号和关键词" },
+    { "pageType": "D", "role": "extension", "label": "延伸阅读", "intent": "提供延伸阅读、纪录片或历史问题" },
+    { "pageType": "A", "role": "ending", "label": "封底", "intent": "形成结束感和人物余韵" }
+  ],
+  "subjectMappings": {
+    "general": "历史",
+    "science": "历史",
+    "chinese": "历史"
+  }
+}
