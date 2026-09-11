@@ -226,7 +226,7 @@ function inferDeckStyleProfile(topic) {
             motifs: "坐标网格、定位点、路线箭头、方格纸纹理",
             texture: "清晰的几何图层与轻微纸面网格",
             consistency: "全套以蓝青黄为主，禁止突然插入完全不相关的大面积绿色或深红色底",
-            variation: "通过点位、坐标轴、信息图布局来做差异化"
+            variation: "通过点位、坐标轴、地图感布局来做差异化"
           }
         },
         {
@@ -264,6 +264,34 @@ function inferDeckStyleProfile(topic) {
   }
 
   // 语文/语言学习类风格推断
+  if (topic.themeFamily === "language-learning" && topic.subject === "english") {
+    // 英语课走卡通课堂风，与中文古诗词的国风路线分开
+    return pickByKeyword(
+      text,
+      [
+        {
+          keywords: ["形容词", "描述", "颜色", "天气", "情感"],
+          profile: {
+            name: "彩绘词卡",
+            palette: "亮蓝、柠黄、珊瑚橙、草绿、纯白",
+            motifs: "圆角卡片、对话气泡、卡通人物、简洁图标",
+            texture: "扁平卡通插画，边缘干净，色彩明亮",
+            consistency: "全套保持明快活泼色系，禁止出现水墨、宣纸或国风元素",
+            variation: "通过人物动作、场景切换和色彩面积变化节奏"
+          }
+        }
+      ],
+      {
+        name: "轻快课堂",
+        palette: "天空蓝、草绿、暖橙、纯白",
+        motifs: "圆角卡片、字母积木、卡通人物、简洁图标",
+        texture: "扁平卡通插画，边缘干净，色彩明亮",
+        consistency: "全套保持明快活泼色系，禁止出现水墨、宣纸或国风元素",
+        variation: "通过人物动作、场景切换和色彩面积变化节奏"
+      }
+    );
+  }
+
   if (topic.themeFamily === "language-learning") {
     return pickByKeyword(
       text,
@@ -417,7 +445,7 @@ function inferDeckStyleProfile(topic) {
           profile: {
             name: "盛世初光",
             palette: "明黄、湖蓝、靛青、玉白",
-            motifs: "朝珠、龙纹、书法卷轴、骑射、山河风貌",
+            motifs: "朝珠、龙纹、书法卷轴、骑射、河山版图",
             texture: "Q版古风人物结合清宫雅致和少年天子成长感",
             consistency: "全套围绕黄蓝白体系展开，禁止单页突然转成重黑重红王朝风",
             variation: "通过少年登基、平乱治河、巡幸学习和盛世治理变化页面"
@@ -674,6 +702,8 @@ function normalizeTopic(item, template) {
   const topicObj = {
     topic: item.topic,
     themeFamily,
+    subject,
+    audience: item.audience || "通用学习者",
     teachingGoal: item.teaching_goal || item.teachingGoal || `帮助学习者理解"${item.topic}"`,
     knowledgePoints: item.knowledge_points || item.knowledgePoints || []
   };

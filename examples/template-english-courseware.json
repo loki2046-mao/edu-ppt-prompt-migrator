@@ -1,0 +1,75 @@
+{
+  "templateName": "英语课件迁移模板",
+  "sourceDeck": "英语单词课",
+  "defaultDomain": "education",
+  "defaultSubject": "english",
+  "defaultRatio": "16:9",
+  "defaultResolution": "4K",
+  "defaultLanguage": "zh-CN",
+  "_comment": "英语专用模板。与语文模板的关键差别：风格为轻快卡通，页面骨架为英语课序列（词汇→语音→句型→对话→听力→文化），且允许画面出现英文。",
+  "pageRoleMapping": {
+    "enabled": true,
+    "configFile": "../references/page-role-sequences.json",
+    "defaultSequence": "english-language"
+  },
+  "styleAnchor": "轻快少儿英语插画、卡通课堂感、清晰教学层级、明快配色",
+  "themeFamilyStyleAnchors": {
+    "language-learning": "轻快少儿英语插画、卡通课堂感、清晰词汇层级、明快活泼配色"
+  },
+  "themeFamilySceneWorlds": {
+    "language-learning": "校园与生活场景、卡通人物互动、词汇所指的真实物件"
+  },
+  "themeFamilyStylePrefixes": {
+    "language-learning": "高审美少儿英语课件插画风格，强调轻快卡通、清晰词汇呈现、明快活泼配色与课堂亲和力。画面适合英语单词、句型、对话、语音和文化类教学演示幻灯片设计。人物用可爱的卡通造型，场景简洁，主体突出。不要出现真实照片质感，不要使用中国传统水墨或国风元素。画面比例 {ratio}，4K及以上清晰度。"
+  },
+  "stylePrefix": "轻快卡通插画风格，扁平化造型，明快活泼配色，人物圆润可爱。画面整体干净，主体突出，背景简洁不抢戏。所有元素均为手绘卡通插画风格，不要出现真实照片质感，不要使用水墨、宣纸或国风元素。用于少儿英语教学演示幻灯片设计，画面比例 {ratio}，4K及以上清晰度。",
+  "globalStyleDNA": [
+    "儿童教育课件风格，画面清晰，信息层级明确",
+    "每页只承载一个核心教学意图，避免画面拥挤",
+    "主体突出，适合 PPT 课件视觉呈现",
+    "统一使用明快、可读、课堂友好的色彩系统",
+    "所有页面必须明确要求4K及以上清晰度"
+  ],
+  "promptScaffold": {
+    "base": "为一页{subjectLabel}PPT课件生成高质量插画提示词，主题是“{topic}”，页面类型为“{pageType}”，页面角色为“{roleLabel}”，页面目标是“{intent}”。整体风格保持{styleText}，画面适合课堂展示，重点内容明确，主体突出，构图完整，细节服务教学表达。",
+    "visualRules": [
+      "画面要体现明确的教学场景或知识表达",
+      "避免纯海报化空镜，保证内容和教学动作可理解",
+      "适合儿童或学生观看，避免压抑和过暗氛围",
+      "明确要求4K及以上清晰度",
+      "如页面需要较多文字承载感，需强调文字区域清晰可读",
+      "本学科允许画面出现英文单词和短句，英文必须拼写正确、字母清晰、无乱码"
+    ],
+    "negativeConstraints": [
+      "避免杂乱背景",
+      "避免过多无关装饰",
+      "避免难以辨认的主体",
+      "避免不适合课堂使用的惊悚或成人化表达",
+      "避免中国传统水墨、宣纸、国风卷轴等与英语教学无关的风格元素",
+      "避免英文拼写错误、字母残缺或随机英文字符"
+    ]
+  },
+  "pageRoleBlueprint": [
+    { "pageType": "A", "role": "cover", "label": "封面", "intent": "建立主题氛围并引出本课主题词" },
+    { "pageType": "D", "role": "goal", "label": "学习目标", "intent": "展示本课学习目标与任务" },
+    { "pageType": "B", "role": "vocabulary", "label": "词汇学习", "intent": "呈现本课核心词汇的拼写、音标与释义" },
+    { "pageType": "D", "role": "phonics", "label": "语音训练", "intent": "呈现字母或字母组合的发音规律" },
+    { "pageType": "B", "role": "sentence-pattern", "label": "句型结构", "intent": "呈现本课核心句型与替换练习" },
+    { "pageType": "C", "role": "dialogue-1", "label": "对话情境一", "intent": "用场景呈现第一段对话" },
+    { "pageType": "C", "role": "dialogue-2", "label": "对话情境二", "intent": "用场景呈现第二段对话" },
+    { "pageType": "C", "role": "listening", "label": "听力输入", "intent": "呈现听力材料对应的场景" },
+    { "pageType": "E", "role": "role-play", "label": "角色扮演", "intent": "设计互动表演任务" },
+    { "pageType": "B", "role": "culture-tips", "label": "文化小贴士", "intent": "补充相关的英语文化常识" },
+    { "pageType": "B", "role": "practice", "label": "巩固练习", "intent": "呈现本课练习与操练任务" },
+    { "pageType": "F", "role": "summary", "label": "知识总结", "intent": "归纳本课核心知识点" },
+    { "pageType": "D", "role": "homework", "label": "课后任务", "intent": "布置课后听说读写任务" },
+    { "pageType": "A", "role": "ending", "label": "封底", "intent": "形成收束与余韵" }
+  ],
+  "subjectMappings": {
+    "chinese": "语文",
+    "math": "数学",
+    "english": "英语",
+    "science": "科学",
+    "general": "通用"
+  }
+}
