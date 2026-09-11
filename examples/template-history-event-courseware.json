@@ -1,0 +1,180 @@
+{
+  "templateName": "历史事件课件迁移模板",
+  "sourceDeck": "历史事件与时期",
+  "defaultDomain": "knowledge",
+  "defaultSubject": "general",
+  "defaultRatio": "16:9",
+  "defaultResolution": "4K",
+  "defaultLanguage": "zh-CN",
+  "styleAnchor": "历史事件叙事插画、朝代氛围、事件场景、清晰叙事层次",
+  "themeFamilyStyleAnchors": {
+    "historical-figures": "历史事件叙事插画、朝代氛围、事件场景、清晰叙事层次",
+    "knowledge-humanities": "历史事件叙事插画、朝代氛围、事件场景、清晰叙事层次"
+  },
+  "themeFamilySceneWorlds": {
+    "historical-figures": "历史现场、时代场景、文献与文物、社会风貌",
+    "knowledge-humanities": "历史现场、时代场景、文献与文物、社会风貌"
+  },
+  "themeFamilyStylePrefixes": {
+    "historical-figures": "高审美历史事件叙事插画风格，强调时代氛围、事件场景、文献器物细节与清晰叙事层次，画面适合历史事件、历史时期与专题类教学演示幻灯片设计。画面需有历史感与故事感，主体突出，构图讲究。不要出现现代照片质感。画面比例 {ratio}，4K及以上清晰度。",
+    "knowledge-humanities": "高审美历史事件叙事插画风格，强调时代氛围、事件场景、文献器物细节与清晰叙事层次，画面适合历史事件、历史时期与专题类教学演示幻灯片设计。画面需有历史感与故事感，主体突出，构图讲究。不要出现现代照片质感。画面比例 {ratio}，4K及以上清晰度。"
+  },
+  "stylePrefix": "Q版历史事件叙事插画风格，人物可爱化但不幼稚，保留朝代气质与时代环境细节。画面整体干净，主体突出，不要出现现代照片质感。用于历史事件与时期类教学演示幻灯片设计，画面比例 {ratio}，4K及以上清晰度。",
+  "pageTypeRules": {
+    "A": {
+      "layoutGuidance": "整页以时代场景或事件现场为主，标题区压在画面留白处，文字量尽量少。",
+      "visualFocus": "画面第一眼要看到本课的标志性场景或时代符号，有历史现场感。",
+      "modelSafety": "不要做成说明书式排版，不要把大量信息挤进画面。"
+    },
+    "B": {
+      "layoutGuidance": "一侧是时代场景、器物或人物群像，另一侧是整洁浅底文字区，比例约四五开。",
+      "visualFocus": "主视觉要服务本页史事讲解，服饰、器物与建筑必须符合所讲年代。",
+      "modelSafety": "不要把图和字混在一起，不要让背景花纹破坏文字可读性。"
+    },
+    "C": {
+      "layoutGuidance": "以事件现场画面为主，底部或一侧预留整块浅色文字承载区。",
+      "visualFocus": "重点是该阶段的事件现场、参与人群与行动，要有明确时间节点感，不要做成空旷摆拍。",
+      "textStrategy": "文字承载区通常位于底部约四分之一到三分之一处，不能压住核心场景。",
+      "modelSafety": "不要做成平铺直叙的静态摆拍，要让人看出这一段史事在发生什么。"
+    },
+    "D": {
+      "layoutGuidance": "大面积文字承载区为主，配一处小型时代器物或场景点缀，整体干净。",
+      "visualFocus": "视觉重点是清晰的信息结构与时间线，不是复杂战场。",
+      "modelSafety": "不要让装饰插图抢走主体，不要生成拥挤背景。"
+    },
+    "E": {
+      "layoutGuidance": "中心放一个思考问题或关键抉择，四周分布史料碎片或人物群像。",
+      "visualFocus": "要让人一眼看到问题中心，再看到四周的思考线索。",
+      "modelSafety": "不要做成普通讲解页，要保留追问感与史料对照感。"
+    },
+    "F": {
+      "layoutGuidance": "图文较均衡，以时代全景或收束画面配合一块结论区，核心影响与意义应当突出。",
+      "visualFocus": "画面要传达历史的收束感与影响感。",
+      "modelSafety": "不要继续堆新史实，要强化归纳与影响提炼。"
+    }
+  },
+  "globalStyleDNA": [
+    "历史课件风格，叙事清晰，信息层级明确",
+    "每页只承载一个核心事件节点、时期特征或知识主题，避免拥挤",
+    "朝代气质、服饰、器物和建筑语汇要符合史实，禁止跨朝代错配",
+    "涉及具体历史人物时，同一人物在本套内保持形象一致",
+    "所有页面必须使用中文提示词",
+    "所有页面必须明确要求4K及以上清晰度"
+  ],
+  "promptScaffold": {
+    "base": "为一页{subjectLabel}历史人物PPT生成高质量插画提示词，主题是“{topic}”，页面类型为“{pageType}”，页面角色为“{roleLabel}”，页面目标是“{intent}”。整体风格保持{styleText}，画面适合课堂展示和人物故事讲述，重点明确，构图完整，细节服务历史叙事。",
+    "visualRules": [
+      "画面要体现明确的人物阶段、事件背景、朝代气质和场景线索",
+      "Q版人物要稳定统一，避免每页都像换了一个角色",
+      "历史人物必须优先符合史实，不可混入其他朝代发式、冠饰、服装和礼制符号",
+      "避免纯海报化空镜，保证历史叙事和教学表达可理解",
+      "明确要求4K及以上清晰度",
+      "如页面需要较多文字承载感，需强调文字区域清晰可读"
+    ],
+    "negativeConstraints": [
+      "避免杂乱背景",
+      "避免过多无关装饰",
+      "避免难以辨认的主体",
+      "避免不适合课堂使用的惊悚或成人化表达",
+      "避免跨朝代服饰器物错配",
+      "避免虚构历史事件或人物关系"
+    ]
+  },
+  "pageRoleBlueprint": [
+    {
+      "pageType": "A",
+      "role": "cover",
+      "label": "封面",
+      "intent": "建立时代氛围并引出本课主题"
+    },
+    {
+      "pageType": "D",
+      "role": "goal",
+      "label": "学习目标",
+      "intent": "展示本课学习目标与任务"
+    },
+    {
+      "pageType": "B",
+      "role": "historicalContext",
+      "label": "时代背景",
+      "intent": "交代事件发生前后的时代状况与国际国内形势"
+    },
+    {
+      "pageType": "B",
+      "role": "cause",
+      "label": "起因",
+      "intent": "梳理直接原因与根本原因"
+    },
+    {
+      "pageType": "C",
+      "role": "processStart",
+      "label": "经过·开端",
+      "intent": "用场景呈现事件是如何开始的"
+    },
+    {
+      "pageType": "C",
+      "role": "processTurn",
+      "label": "经过·转折",
+      "intent": "呈现事件进程中的关键转折"
+    },
+    {
+      "pageType": "C",
+      "role": "processClimax",
+      "label": "经过·高潮",
+      "intent": "呈现事件最激烈或最关键的场面"
+    },
+    {
+      "pageType": "B",
+      "role": "result",
+      "label": "结果",
+      "intent": "交代事件最终结果与直接后果"
+    },
+    {
+      "pageType": "B",
+      "role": "keyFigures",
+      "label": "关键人物",
+      "intent": "介绍事件中的关键人物及其作用"
+    },
+    {
+      "pageType": "B",
+      "role": "historicalImpact",
+      "label": "历史影响",
+      "intent": "说明事件对后世的深远影响与历史地位"
+    },
+    {
+      "pageType": "B",
+      "role": "relics",
+      "label": "文物与史料",
+      "intent": "展示相关文物、文献与史料线索"
+    },
+    {
+      "pageType": "E",
+      "role": "interaction",
+      "label": "互动思考",
+      "intent": "设计讨论问题与发散思考"
+    },
+    {
+      "pageType": "F",
+      "role": "summary",
+      "label": "知识总结",
+      "intent": "归纳本课核心知识点"
+    },
+    {
+      "pageType": "A",
+      "role": "ending",
+      "label": "封底",
+      "intent": "形成收束与余韵"
+    }
+  ],
+  "subjectMappings": {
+    "general": "历史",
+    "science": "历史",
+    "chinese": "历史"
+  },
+  "_comment": "历史事件/时期专用模板。骨架为 背景→起因→经过→结果→影响，与人物传记模板区分开，不生成人物事实卡。",
+  "pageRoleMapping": {
+    "enabled": true,
+    "configFile": "../references/page-role-sequences.json",
+    "defaultSequence": "historical-event"
+  }
+}

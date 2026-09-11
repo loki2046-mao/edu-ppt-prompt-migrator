@@ -77,7 +77,7 @@ const DISPLAY_MAPS = {
     "math-thinking": "数学思维",
     "science-principles": "科学原理",
     "nature-observation": "自然观察",
-    "historical-figures": "历史人物",
+    "historical-figures": "历史人文",
     "knowledge-humanities": "人文历史",
     astronomy: "天文宇宙",
     "general-growth": "成长教育",
@@ -94,7 +94,10 @@ const DISPLAY_MAPS = {
     "case-study": "案例型",
     "scene-based": "情境型",
     dialogue: "对话型",
-    experiment: "实验型"
+    experiment: "实验型",
+    event: "事件型",
+    biography: "人物传记型",
+    language: "语言型"
   },
   subject: {
     chinese: "语文",
@@ -152,7 +155,7 @@ function displayValue(kind, value) {
 const PAGE_TYPE_RULES = {
   A: {
     layoutGuidance: "整页以全幅主视觉为主，标题区压在画面留白处，主视觉承担第一视觉重心，文字量尽量少。",
-    visualFocus: "画面第一眼必须看到主题主体或最强戏剧瞬间，适合封面、高潮页、封底。",
+    visualFocus: "画面第一眼必须看到主题主体或最强视觉重心，适合封面、重点页、封底。",
     textStrategy: "保留上方或中上部清晰留白，用于后期叠加大标题或短句。",
     modelSafety: "不要做成说明书式排版，不要把大量信息挤进画面。"
   },
@@ -201,6 +204,66 @@ function pickByKeyword(text, rules, fallback) {
 
 function inferDeckStyleProfile(topic) {
   const text = `${topic.topic} ${topic.teachingGoal} ${(topic.knowledgePoints || []).join(" ")}`;
+
+  // ===== 学科定档：每科全程只用一套档案，保证整套教材风格统一 =====
+  // 以前全靠关键词猜风格，单字关键词会串档（"三角形的面积"里的"积"命中运算规则、
+  // 英语提示词里的"词"字命中古诗词规则），出现过数学课被套国风档案、
+  // 历史事件课被套人物传记档案的问题。改为按学科直接定档。
+  if (topic.subject === "chinese") {
+    return {
+      name: "轻诗意阅读",
+      palette: "雾蓝、米白、杏黄、柔橘",
+      motifs: "花瓣、风线、纸张留白、轻笔触、诗词意象剪影",
+      texture: "轻柔插画纸感与通透水彩边缘",
+      consistency: "全套保持低饱和柔色体系，禁止突然切换高饱和商业海报色，禁止出现现代卡通与商业海报质感",
+      variation: "通过季节意象、留白比例与远近景变化丰富页面"
+    };
+  }
+
+  if (topic.subject === "math") {
+    return {
+      name: "运算工坊",
+      palette: "宝石蓝、琥珀橙、暖白、少量深灰",
+      motifs: "算式模块、竖式框、数轴、几何图形、流程箭头、卡片式题框",
+      texture: "板书感与信息卡片结合的轻质感平面风格",
+      consistency: "全套维持蓝橙白主配色，任何单页都不得脱离这套色彩结构",
+      variation: "通过卡片组合、算式排布、流程图形态变化页间节奏"
+    };
+  }
+
+  if (topic.subject === "english") {
+    return {
+      name: "轻快课堂",
+      palette: "天空蓝、草绿、暖橙、纯白",
+      motifs: "圆角卡片、字母积木、卡通人物、简洁图标",
+      texture: "扁平卡通插画，边缘干净，色彩明亮",
+      consistency: "全套保持明快活泼色系，禁止出现水墨、宣纸或国风元素",
+      variation: "通过人物动作、场景切换和色彩面积变化节奏"
+    };
+  }
+
+  if (topic.subject === "history") {
+    // 近现代史不用宫廷帝王档案，改用史料档案风，避免 1921 年配宫城赤金
+    const isModern = /鸦片战争|洋务运动|辛亥革命|新文化运动|五四运动|中国共产党|长征|抗日战争|新中国|改革开放|回归|红色资源|党的奋斗|时代变迁|图书业|近代|现代/.test(text);
+    if (isModern) {
+      return {
+        name: "赤墨档案",
+        palette: "暗红、墨黑、纸白、铜金",
+        motifs: "旧报刊、档案纸、标语版面、老照片构图框、年代物件",
+        texture: "史料档案与版画质感的Q版历史插画，庄重克制",
+        consistency: "全套保持暗红墨黑纸白铜金体系，禁止出现宫廷华美装饰，禁止出现戏谑卖萌的夸张表情",
+        variation: "通过年代物件、版面构成与场景切换变化节奏"
+      };
+    }
+    return {
+      name: "玄黑帝国",
+      palette: "玄黑、赤金、黛青、玉白",
+      motifs: "宫城、器物、简牍、纹样、朝代建筑与场景",
+      texture: "Q版古风事件叙事插画，庄重大气",
+      consistency: "全套必须使用同一朝代气质与近似色系，不允许单页跳成现代扁平风或完全不同朝代风格",
+      variation: "通过时代场景、器物服饰与空间变化做差异"
+    };
+  }
 
   // 数学类风格推断
   if (topic.themeFamily === "math-thinking") {
@@ -464,10 +527,10 @@ function inferDeckStyleProfile(topic) {
         }
       ],
       {
-        name: "古风人物传记",
-        palette: "国风主色、朝代辅色、留白色三层结构",
-        motifs: "宫殿、卷轴、纹样、器物、人物神态",
-        texture: "Q版古风人物叙事插画",
+        name: "玄黑帝国",
+        palette: "玄黑、赤金、黛青、玉白",
+        motifs: "宫城、器物、简牍、纹样、朝代建筑与场景",
+        texture: "Q版古风事件叙事插画，庄重大气",
         consistency: "全套必须使用同一朝代气质和近似色系，不允许单页跳成现代扁平风或完全不同朝代风格",
         variation: "通过人生阶段、事件场景、服饰器物和朝代空间变化节奏"
       }
@@ -699,18 +762,20 @@ function normalizeTopic(item, template) {
   );
 
   // 构建主题对象
+  const topicType = item.topic_type || item.topicType || "concept";
   const topicObj = {
     topic: item.topic,
     themeFamily,
+    topicType,
     subject,
     audience: item.audience || "通用学习者",
     teachingGoal: item.teaching_goal || item.teachingGoal || `帮助学习者理解"${item.topic}"`,
     knowledgePoints: item.knowledge_points || item.knowledgePoints || []
   };
 
-  // 推断历史人物档案
+  // 推断历史人物档案（仅限真正的人物传记类，事件/时期类不生成）
   let historicalProfile = null;
-  if (themeFamily === "historical-figures" || themeFamily === "knowledge-humanities") {
+  if ((themeFamily === "historical-figures" || themeFamily === "knowledge-humanities") && topicType === "biography") {
     historicalProfile = item.historical_figure_profile ||
       item.historicalFigureProfile ||
       inferHistoricalFigureProfile(topicObj);
@@ -720,7 +785,7 @@ function normalizeTopic(item, template) {
     topic: item.topic,
     domain: item.domain || template.defaultDomain || "education",
     themeFamily,
-    topicType: item.topic_type || item.topicType || "concept",
+    topicType,
     subject,
     audience: item.audience || "通用学习者",
     gradeBand: item.grade_band || item.gradeBand || "general-public",
@@ -922,16 +987,22 @@ function buildContentTask(topic, page, totalPages) {
   return `围绕"${topic.topic}"当前页的核心内容展开，让本页承担明确、单一、可感知的知识任务`;
 }
 
-function buildLayoutGuidance(page) {
-  return page.layoutGuidance || PAGE_TYPE_RULES[page.pageType || "B"]?.layoutGuidance || "";
+function resolvePageTypeRule(page, template) {
+  const type = page.pageType || "B";
+  // 模板可以按学科改写页型文案，避免古诗、历史事件被套上小说式"情节张力"措辞
+  return template?.pageTypeRules?.[type] || PAGE_TYPE_RULES[type] || {};
 }
 
-function buildVisualFocus(page) {
-  return page.visualFocus || PAGE_TYPE_RULES[page.pageType || "B"]?.visualFocus || "";
+function buildLayoutGuidance(page, template) {
+  return page.layoutGuidance || resolvePageTypeRule(page, template).layoutGuidance || "";
 }
 
-function buildModelSafety(page) {
-  return page.modelSafety || PAGE_TYPE_RULES[page.pageType || "B"]?.modelSafety || "";
+function buildVisualFocus(page, template) {
+  return page.visualFocus || resolvePageTypeRule(page, template).visualFocus || "";
+}
+
+function buildModelSafety(page, template) {
+  return page.modelSafety || resolvePageTypeRule(page, template).modelSafety || "";
 }
 
 // ==================== 课件构建 ====================
@@ -947,9 +1018,9 @@ function buildDeck(topic, template) {
       title: buildTitle(topic, rawPage, index),
       intent: rawPage.intent,
       contentTask: buildContentTask(topic, rawPage, pageRoles.length),
-      layoutGuidance: buildLayoutGuidance(rawPage),
-      visualFocus: buildVisualFocus(rawPage),
-      modelSafety: buildModelSafety(rawPage)
+      layoutGuidance: buildLayoutGuidance(rawPage, template),
+      visualFocus: buildVisualFocus(rawPage, template),
+      modelSafety: buildModelSafety(rawPage, template)
     };
     return {
       ...page,

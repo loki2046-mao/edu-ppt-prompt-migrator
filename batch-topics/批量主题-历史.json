@@ -1,25 +1,555 @@
 [
-  {"topic":"北京史前文明","domain":"education","theme_family":"historical-figures","topic_type":"biography","subject":"history","audience":"初中历史","grade_band":"junior_high","chapter_count":16,"ratio":"16:9","resolution":"4K","style_keywords":["Q版","历史课件","考古纪实"],"teaching_goal":"了解北京地区早期人类的活动与文明演进","knowledge_points":["周口店北京人","山顶洞人","新石器时代","西周燕国"]},
-  {"topic":"春秋铁器与生产力变革","domain":"education","theme_family":"historical-figures","topic_type":"biography","subject":"history","audience":"初中历史","grade_band":"junior_high","chapter_count":16,"ratio":"16:9","resolution":"4K","style_keywords":["Q版","历史课件","青铜器质感"],"teaching_goal":"理解铁器使用对生产力和社会变革的推动作用","knowledge_points":["铁农具的使用","牛耕的推广","生产力提高","井田制的瓦解"]},
-  {"topic":"秦朝巩固统一","domain":"education","theme_family":"historical-figures","topic_type":"biography","subject":"history","audience":"初中历史","grade_band":"junior_high","chapter_count":16,"ratio":"16:9","resolution":"4K","style_keywords":["Q版","历史课件","秦风黑红"],"teaching_goal":"掌握秦朝巩固统一的各项措施及其影响","knowledge_points":["政治：郡县制","经济：统一度量衡与货币","文化：统一文字","军事：修筑长城","交通：车同轨、修驰道"]},
-  {"topic":"魏晋民族交融","domain":"education","theme_family":"historical-figures","topic_type":"biography","subject":"history","audience":"初中历史","grade_band":"junior_high","chapter_count":16,"ratio":"16:9","resolution":"4K","style_keywords":["Q版","历史课件","南北交融"],"teaching_goal":"理解魏晋南北朝时期民族交融的表现与意义","knowledge_points":["北方民族内迁","孝文帝改革","胡汉交融","江南地区的开发"]},
-  {"topic":"唐都长安","domain":"education","theme_family":"historical-figures","topic_type":"biography","subject":"history","audience":"初中历史","grade_band":"junior_high","chapter_count":16,"ratio":"16:9","resolution":"4K","style_keywords":["Q版","历史课件","盛唐气象"],"teaching_goal":"认识唐都长安的城市格局与国际地位","knowledge_points":["长安城的坊市布局","商业与文化的繁荣","丝绸之路的起点","国际交流与外来文化"]},
-  {"topic":"宋代科技","domain":"education","theme_family":"historical-figures","topic_type":"biography","subject":"history","audience":"初中历史","grade_band":"junior_high","chapter_count":16,"ratio":"16:9","resolution":"4K","style_keywords":["Q版","历史课件","宋韵清雅"],"teaching_goal":"了解宋代的重要科技成就及其世界影响","knowledge_points":["活字印刷术","指南针应用于航海","火药武器","宋代造船与海外贸易"]},
-  {"topic":"元朝大一统","domain":"education","theme_family":"historical-figures","topic_type":"biography","subject":"history","audience":"初中历史","grade_band":"junior_high","chapter_count":16,"ratio":"16:9","resolution":"4K","style_keywords":["Q版","历史课件","草原气象"],"teaching_goal":"理解元朝统一的意义与行省制度的创立","knowledge_points":["元朝的统一","行省制度","宣政院管辖西藏","民族交融的新发展"]},
-  {"topic":"明清北京城","domain":"education","theme_family":"historical-figures","topic_type":"biography","subject":"history","audience":"初中历史","grade_band":"junior_high","chapter_count":16,"ratio":"16:9","resolution":"4K","style_keywords":["Q版","历史课件","宫城红墙"],"teaching_goal":"了解明清北京城的营建格局与中轴线","knowledge_points":["紫禁城的营建","中轴对称的布局","内城外城的结构","北京城的历史地位"]},
-  {"topic":"明清海禁与闭关锁国","domain":"education","theme_family":"historical-figures","topic_type":"biography","subject":"history","audience":"初中历史","grade_band":"junior_high","chapter_count":16,"ratio":"16:9","resolution":"4K","style_keywords":["Q版","历史课件","海港帆船"],"teaching_goal":"理解闭关锁国政策的由来与影响","knowledge_points":["明初的海禁","清代的闭关锁国","广州十三行","与工业革命时期的西方对比"]},
-  {"topic":"鸦片战争","domain":"education","theme_family":"historical-figures","topic_type":"biography","subject":"history","audience":"初中历史","grade_band":"junior_high","chapter_count":16,"ratio":"16:9","resolution":"4K","style_keywords":["Q版","历史课件","近代海战"],"teaching_goal":"掌握鸦片战争的背景、过程与影响","knowledge_points":["虎门销烟","南京条约","中国开始沦为半殖民地半封建社会","近代史的开端"]},
-  {"topic":"洋务运动","domain":"education","theme_family":"historical-figures","topic_type":"biography","subject":"history","audience":"初中历史","grade_band":"junior_high","chapter_count":16,"ratio":"16:9","resolution":"4K","style_keywords":["Q版","历史课件","近代工业"],"teaching_goal":"理解洋务运动的内容、性质与局限","knowledge_points":["自强与求富","军事工业与民用工业","北洋水师","洋务运动的失败原因"]},
-  {"topic":"辛亥革命","domain":"education","theme_family":"historical-figures","topic_type":"biography","subject":"history","audience":"初中历史","grade_band":"junior_high","chapter_count":16,"ratio":"16:9","resolution":"4K","style_keywords":["Q版","历史课件","民国初年"],"teaching_goal":"掌握辛亥革命的经过与历史意义","knowledge_points":["武昌起义","中华民国成立","推翻君主专制制度","革命果实被窃取"]},
-  {"topic":"新文化运动","domain":"education","theme_family":"historical-figures","topic_type":"biography","subject":"history","audience":"初中历史","grade_band":"junior_high","chapter_count":16,"ratio":"16:9","resolution":"4K","style_keywords":["Q版","历史课件","新青年"],"teaching_goal":"理解新文化运动的内容与思想解放意义","knowledge_points":["民主与科学","新青年杂志","白话文运动","思想解放的作用"]},
-  {"topic":"五四运动","domain":"education","theme_family":"historical-figures","topic_type":"biography","subject":"history","audience":"初中历史","grade_band":"junior_high","chapter_count":16,"ratio":"16:9","resolution":"4K","style_keywords":["Q版","历史课件","学生运动"],"teaching_goal":"掌握五四运动的经过与历史意义","knowledge_points":["巴黎和会与外交失败","学生罢课与工人罢工","外争主权内除国贼","新民主主义革命的开端"]},
-  {"topic":"中国共产党成立","domain":"education","theme_family":"historical-figures","topic_type":"biography","subject":"history","audience":"初中历史","grade_band":"junior_high","chapter_count":16,"ratio":"16:9","resolution":"4K","style_keywords":["Q版","历史课件","红船启航"],"teaching_goal":"了解中国共产党成立的历史条件与意义","knowledge_points":["马克思主义的传播","各地共产党早期组织","中共一大召开","中国革命面貌焕然一新"]},
-  {"topic":"长征","domain":"education","theme_family":"historical-figures","topic_type":"biography","subject":"history","audience":"初中历史","grade_band":"junior_high","chapter_count":16,"ratio":"16:9","resolution":"4K","style_keywords":["Q版","历史课件","雪山草地"],"teaching_goal":"了解红军长征的历程与长征精神","knowledge_points":["第五次反围剿失利","遵义会议","爬雪山过草地","长征胜利的意义"]},
-  {"topic":"抗日战争","domain":"education","theme_family":"historical-figures","topic_type":"biography","subject":"history","audience":"初中历史","grade_band":"junior_high","chapter_count":16,"ratio":"16:9","resolution":"4K","style_keywords":["Q版","历史课件","全民抗战"],"teaching_goal":"理解抗日战争的经过、胜利原因与历史意义","knowledge_points":["九一八事变与七七事变","抗日民族统一战线","正面战场与敌后战场","抗战胜利的意义"]},
-  {"topic":"新中国成立","domain":"education","theme_family":"historical-figures","topic_type":"biography","subject":"history","audience":"初中历史","grade_band":"junior_high","chapter_count":16,"ratio":"16:9","resolution":"4K","style_keywords":["Q版","历史课件","开国大典"],"teaching_goal":"了解新中国成立的准备、过程与历史意义","knowledge_points":["第一届政协会议","开国大典","新中国成立的意义","人民当家作主"]},
-  {"topic":"改革开放","domain":"education","theme_family":"historical-figures","topic_type":"biography","subject":"history","audience":"初中历史","grade_band":"junior_high","chapter_count":16,"ratio":"16:9","resolution":"4K","style_keywords":["Q版","历史课件","特区建设"],"teaching_goal":"理解改革开放的决策过程与深远影响","knowledge_points":["十一届三中全会","家庭联产承包责任制","经济特区","社会主义市场经济体制"]},
-  {"topic":"香港澳门回归","domain":"education","theme_family":"historical-figures","topic_type":"biography","subject":"history","audience":"初中历史","grade_band":"junior_high","chapter_count":16,"ratio":"16:9","resolution":"4K","style_keywords":["Q版","历史课件","紫荆莲花"],"teaching_goal":"了解香港澳门回归的历程与意义","knowledge_points":["一国两制的构想","中英联合声明与中葡联合声明","香港回归","澳门回归"]},
-  {"topic":"红色资源与党的奋斗历程","domain":"education","theme_family":"historical-figures","topic_type":"biography","subject":"history","audience":"初中历史","grade_band":"junior_high","chapter_count":16,"ratio":"16:9","resolution":"4K","style_keywords":["Q版","历史课件","革命纪念地"],"teaching_goal":"理解红色资源的价值与党的奋斗历程","knowledge_points":["重要革命纪念地","革命文物与史料","红色精神的传承","历史学习的方法"]},
-  {"topic":"体育运动与时代变迁","domain":"education","theme_family":"historical-figures","topic_type":"biography","subject":"history","audience":"初中历史","grade_band":"junior_high","chapter_count":16,"ratio":"16:9","resolution":"4K","style_keywords":["Q版","历史课件","体育风貌"],"teaching_goal":"通过体育运动的变化理解时代发展","knowledge_points":["近代体育的传入","新中国体育事业的发展","奥运会与体育强国","体育折射的时代印记"]},
-  {"topic":"北京图书业与书香北京","domain":"education","theme_family":"historical-figures","topic_type":"biography","subject":"history","audience":"初中历史","grade_band":"junior_high","chapter_count":16,"ratio":"16:9","resolution":"4K","style_keywords":["Q版","历史课件","书肆墨香"],"teaching_goal":"了解北京图书业的发展脉络与城市文化的关系","knowledge_points":["琉璃厂书肆","商务印书馆与中华书局","近现代出版业","书香城市建设"]}
+  {
+    "topic": "北京史前文明",
+    "domain": "education",
+    "theme_family": "historical-figures",
+    "topic_type": "event",
+    "subject": "history",
+    "audience": "初中历史",
+    "grade_band": "junior_high",
+    "chapter_count": 14,
+    "ratio": "16:9",
+    "resolution": "4K",
+    "style_keywords": [
+      "Q版",
+      "历史课件",
+      "考古纪实"
+    ],
+    "teaching_goal": "了解北京地区早期人类的活动与文明演进",
+    "knowledge_points": [
+      "周口店北京人",
+      "山顶洞人",
+      "新石器时代",
+      "西周燕国"
+    ]
+  },
+  {
+    "topic": "春秋铁器与生产力变革",
+    "domain": "education",
+    "theme_family": "historical-figures",
+    "topic_type": "event",
+    "subject": "history",
+    "audience": "初中历史",
+    "grade_band": "junior_high",
+    "chapter_count": 14,
+    "ratio": "16:9",
+    "resolution": "4K",
+    "style_keywords": [
+      "Q版",
+      "历史课件",
+      "青铜器质感"
+    ],
+    "teaching_goal": "理解铁器使用对生产力和社会变革的推动作用",
+    "knowledge_points": [
+      "铁农具的使用",
+      "牛耕的推广",
+      "生产力提高",
+      "井田制的瓦解"
+    ]
+  },
+  {
+    "topic": "秦朝巩固统一",
+    "domain": "education",
+    "theme_family": "historical-figures",
+    "topic_type": "event",
+    "subject": "history",
+    "audience": "初中历史",
+    "grade_band": "junior_high",
+    "chapter_count": 14,
+    "ratio": "16:9",
+    "resolution": "4K",
+    "style_keywords": [
+      "Q版",
+      "历史课件",
+      "秦风黑红"
+    ],
+    "teaching_goal": "掌握秦朝巩固统一的各项措施及其影响",
+    "knowledge_points": [
+      "政治：郡县制",
+      "经济：统一度量衡与货币",
+      "文化：统一文字",
+      "军事：修筑长城",
+      "交通：车同轨、修驰道"
+    ]
+  },
+  {
+    "topic": "魏晋民族交融",
+    "domain": "education",
+    "theme_family": "historical-figures",
+    "topic_type": "event",
+    "subject": "history",
+    "audience": "初中历史",
+    "grade_band": "junior_high",
+    "chapter_count": 14,
+    "ratio": "16:9",
+    "resolution": "4K",
+    "style_keywords": [
+      "Q版",
+      "历史课件",
+      "南北交融"
+    ],
+    "teaching_goal": "理解魏晋南北朝时期民族交融的表现与意义",
+    "knowledge_points": [
+      "北方民族内迁",
+      "孝文帝改革",
+      "胡汉交融",
+      "江南地区的开发"
+    ]
+  },
+  {
+    "topic": "唐都长安",
+    "domain": "education",
+    "theme_family": "historical-figures",
+    "topic_type": "event",
+    "subject": "history",
+    "audience": "初中历史",
+    "grade_band": "junior_high",
+    "chapter_count": 14,
+    "ratio": "16:9",
+    "resolution": "4K",
+    "style_keywords": [
+      "Q版",
+      "历史课件",
+      "盛唐气象"
+    ],
+    "teaching_goal": "认识唐都长安的城市格局与国际地位",
+    "knowledge_points": [
+      "长安城的坊市布局",
+      "商业与文化的繁荣",
+      "丝绸之路的起点",
+      "国际交流与外来文化"
+    ]
+  },
+  {
+    "topic": "宋代科技",
+    "domain": "education",
+    "theme_family": "historical-figures",
+    "topic_type": "event",
+    "subject": "history",
+    "audience": "初中历史",
+    "grade_band": "junior_high",
+    "chapter_count": 14,
+    "ratio": "16:9",
+    "resolution": "4K",
+    "style_keywords": [
+      "Q版",
+      "历史课件",
+      "宋韵清雅"
+    ],
+    "teaching_goal": "了解宋代的重要科技成就及其世界影响",
+    "knowledge_points": [
+      "活字印刷术",
+      "指南针应用于航海",
+      "火药武器",
+      "宋代造船与海外贸易"
+    ]
+  },
+  {
+    "topic": "元朝大一统",
+    "domain": "education",
+    "theme_family": "historical-figures",
+    "topic_type": "event",
+    "subject": "history",
+    "audience": "初中历史",
+    "grade_band": "junior_high",
+    "chapter_count": 14,
+    "ratio": "16:9",
+    "resolution": "4K",
+    "style_keywords": [
+      "Q版",
+      "历史课件",
+      "草原气象"
+    ],
+    "teaching_goal": "理解元朝统一的意义与行省制度的创立",
+    "knowledge_points": [
+      "元朝的统一",
+      "行省制度",
+      "宣政院管辖西藏",
+      "民族交融的新发展"
+    ]
+  },
+  {
+    "topic": "明清北京城",
+    "domain": "education",
+    "theme_family": "historical-figures",
+    "topic_type": "event",
+    "subject": "history",
+    "audience": "初中历史",
+    "grade_band": "junior_high",
+    "chapter_count": 14,
+    "ratio": "16:9",
+    "resolution": "4K",
+    "style_keywords": [
+      "Q版",
+      "历史课件",
+      "宫城红墙"
+    ],
+    "teaching_goal": "了解明清北京城的营建格局与中轴线",
+    "knowledge_points": [
+      "紫禁城的营建",
+      "中轴对称的布局",
+      "内城外城的结构",
+      "北京城的历史地位"
+    ]
+  },
+  {
+    "topic": "明清海禁与闭关锁国",
+    "domain": "education",
+    "theme_family": "historical-figures",
+    "topic_type": "event",
+    "subject": "history",
+    "audience": "初中历史",
+    "grade_band": "junior_high",
+    "chapter_count": 14,
+    "ratio": "16:9",
+    "resolution": "4K",
+    "style_keywords": [
+      "Q版",
+      "历史课件",
+      "海港帆船"
+    ],
+    "teaching_goal": "理解闭关锁国政策的由来与影响",
+    "knowledge_points": [
+      "明初的海禁",
+      "清代的闭关锁国",
+      "广州十三行",
+      "与工业革命时期的西方对比"
+    ]
+  },
+  {
+    "topic": "鸦片战争",
+    "domain": "education",
+    "theme_family": "historical-figures",
+    "topic_type": "event",
+    "subject": "history",
+    "audience": "初中历史",
+    "grade_band": "junior_high",
+    "chapter_count": 14,
+    "ratio": "16:9",
+    "resolution": "4K",
+    "style_keywords": [
+      "Q版",
+      "历史课件",
+      "近代海战"
+    ],
+    "teaching_goal": "掌握鸦片战争的背景、过程与影响",
+    "knowledge_points": [
+      "虎门销烟",
+      "南京条约",
+      "中国开始沦为半殖民地半封建社会",
+      "近代史的开端"
+    ]
+  },
+  {
+    "topic": "洋务运动",
+    "domain": "education",
+    "theme_family": "historical-figures",
+    "topic_type": "event",
+    "subject": "history",
+    "audience": "初中历史",
+    "grade_band": "junior_high",
+    "chapter_count": 14,
+    "ratio": "16:9",
+    "resolution": "4K",
+    "style_keywords": [
+      "Q版",
+      "历史课件",
+      "近代工业"
+    ],
+    "teaching_goal": "理解洋务运动的内容、性质与局限",
+    "knowledge_points": [
+      "自强与求富",
+      "军事工业与民用工业",
+      "北洋水师",
+      "洋务运动的失败原因"
+    ]
+  },
+  {
+    "topic": "辛亥革命",
+    "domain": "education",
+    "theme_family": "historical-figures",
+    "topic_type": "event",
+    "subject": "history",
+    "audience": "初中历史",
+    "grade_band": "junior_high",
+    "chapter_count": 14,
+    "ratio": "16:9",
+    "resolution": "4K",
+    "style_keywords": [
+      "Q版",
+      "历史课件",
+      "民国初年"
+    ],
+    "teaching_goal": "掌握辛亥革命的经过与历史意义",
+    "knowledge_points": [
+      "武昌起义",
+      "中华民国成立",
+      "推翻君主专制制度",
+      "革命果实被窃取"
+    ]
+  },
+  {
+    "topic": "新文化运动",
+    "domain": "education",
+    "theme_family": "historical-figures",
+    "topic_type": "event",
+    "subject": "history",
+    "audience": "初中历史",
+    "grade_band": "junior_high",
+    "chapter_count": 14,
+    "ratio": "16:9",
+    "resolution": "4K",
+    "style_keywords": [
+      "Q版",
+      "历史课件",
+      "新青年"
+    ],
+    "teaching_goal": "理解新文化运动的内容与思想解放意义",
+    "knowledge_points": [
+      "民主与科学",
+      "新青年杂志",
+      "白话文运动",
+      "思想解放的作用"
+    ]
+  },
+  {
+    "topic": "五四运动",
+    "domain": "education",
+    "theme_family": "historical-figures",
+    "topic_type": "event",
+    "subject": "history",
+    "audience": "初中历史",
+    "grade_band": "junior_high",
+    "chapter_count": 14,
+    "ratio": "16:9",
+    "resolution": "4K",
+    "style_keywords": [
+      "Q版",
+      "历史课件",
+      "学生运动"
+    ],
+    "teaching_goal": "掌握五四运动的经过与历史意义",
+    "knowledge_points": [
+      "巴黎和会与外交失败",
+      "学生罢课与工人罢工",
+      "外争主权内除国贼",
+      "新民主主义革命的开端"
+    ]
+  },
+  {
+    "topic": "中国共产党成立",
+    "domain": "education",
+    "theme_family": "historical-figures",
+    "topic_type": "event",
+    "subject": "history",
+    "audience": "初中历史",
+    "grade_band": "junior_high",
+    "chapter_count": 14,
+    "ratio": "16:9",
+    "resolution": "4K",
+    "style_keywords": [
+      "Q版",
+      "历史课件",
+      "红船启航"
+    ],
+    "teaching_goal": "了解中国共产党成立的历史条件与意义",
+    "knowledge_points": [
+      "马克思主义的传播",
+      "各地共产党早期组织",
+      "中共一大召开",
+      "中国革命面貌焕然一新"
+    ]
+  },
+  {
+    "topic": "长征",
+    "domain": "education",
+    "theme_family": "historical-figures",
+    "topic_type": "event",
+    "subject": "history",
+    "audience": "初中历史",
+    "grade_band": "junior_high",
+    "chapter_count": 14,
+    "ratio": "16:9",
+    "resolution": "4K",
+    "style_keywords": [
+      "Q版",
+      "历史课件",
+      "雪山草地"
+    ],
+    "teaching_goal": "了解红军长征的历程与长征精神",
+    "knowledge_points": [
+      "第五次反围剿失利",
+      "遵义会议",
+      "爬雪山过草地",
+      "长征胜利的意义"
+    ]
+  },
+  {
+    "topic": "抗日战争",
+    "domain": "education",
+    "theme_family": "historical-figures",
+    "topic_type": "event",
+    "subject": "history",
+    "audience": "初中历史",
+    "grade_band": "junior_high",
+    "chapter_count": 14,
+    "ratio": "16:9",
+    "resolution": "4K",
+    "style_keywords": [
+      "Q版",
+      "历史课件",
+      "全民抗战"
+    ],
+    "teaching_goal": "理解抗日战争的经过、胜利原因与历史意义",
+    "knowledge_points": [
+      "九一八事变与七七事变",
+      "抗日民族统一战线",
+      "正面战场与敌后战场",
+      "抗战胜利的意义"
+    ]
+  },
+  {
+    "topic": "新中国成立",
+    "domain": "education",
+    "theme_family": "historical-figures",
+    "topic_type": "event",
+    "subject": "history",
+    "audience": "初中历史",
+    "grade_band": "junior_high",
+    "chapter_count": 14,
+    "ratio": "16:9",
+    "resolution": "4K",
+    "style_keywords": [
+      "Q版",
+      "历史课件",
+      "开国大典"
+    ],
+    "teaching_goal": "了解新中国成立的准备、过程与历史意义",
+    "knowledge_points": [
+      "第一届政协会议",
+      "开国大典",
+      "新中国成立的意义",
+      "人民当家作主"
+    ]
+  },
+  {
+    "topic": "改革开放",
+    "domain": "education",
+    "theme_family": "historical-figures",
+    "topic_type": "event",
+    "subject": "history",
+    "audience": "初中历史",
+    "grade_band": "junior_high",
+    "chapter_count": 14,
+    "ratio": "16:9",
+    "resolution": "4K",
+    "style_keywords": [
+      "Q版",
+      "历史课件",
+      "特区建设"
+    ],
+    "teaching_goal": "理解改革开放的决策过程与深远影响",
+    "knowledge_points": [
+      "十一届三中全会",
+      "家庭联产承包责任制",
+      "经济特区",
+      "社会主义市场经济体制"
+    ]
+  },
+  {
+    "topic": "香港澳门回归",
+    "domain": "education",
+    "theme_family": "historical-figures",
+    "topic_type": "event",
+    "subject": "history",
+    "audience": "初中历史",
+    "grade_band": "junior_high",
+    "chapter_count": 14,
+    "ratio": "16:9",
+    "resolution": "4K",
+    "style_keywords": [
+      "Q版",
+      "历史课件",
+      "紫荆莲花"
+    ],
+    "teaching_goal": "了解香港澳门回归的历程与意义",
+    "knowledge_points": [
+      "一国两制的构想",
+      "中英联合声明与中葡联合声明",
+      "香港回归",
+      "澳门回归"
+    ]
+  },
+  {
+    "topic": "红色资源与党的奋斗历程",
+    "domain": "education",
+    "theme_family": "historical-figures",
+    "topic_type": "event",
+    "subject": "history",
+    "audience": "初中历史",
+    "grade_band": "junior_high",
+    "chapter_count": 14,
+    "ratio": "16:9",
+    "resolution": "4K",
+    "style_keywords": [
+      "Q版",
+      "历史课件",
+      "革命纪念地"
+    ],
+    "teaching_goal": "理解红色资源的价值与党的奋斗历程",
+    "knowledge_points": [
+      "重要革命纪念地",
+      "革命文物与史料",
+      "红色精神的传承",
+      "历史学习的方法"
+    ]
+  },
+  {
+    "topic": "体育运动与时代变迁",
+    "domain": "education",
+    "theme_family": "historical-figures",
+    "topic_type": "event",
+    "subject": "history",
+    "audience": "初中历史",
+    "grade_band": "junior_high",
+    "chapter_count": 14,
+    "ratio": "16:9",
+    "resolution": "4K",
+    "style_keywords": [
+      "Q版",
+      "历史课件",
+      "体育风貌"
+    ],
+    "teaching_goal": "通过体育运动的变化理解时代发展",
+    "knowledge_points": [
+      "近代体育的传入",
+      "新中国体育事业的发展",
+      "奥运会与体育强国",
+      "体育折射的时代印记"
+    ]
+  },
+  {
+    "topic": "北京图书业与书香北京",
+    "domain": "education",
+    "theme_family": "historical-figures",
+    "topic_type": "event",
+    "subject": "history",
+    "audience": "初中历史",
+    "grade_band": "junior_high",
+    "chapter_count": 14,
+    "ratio": "16:9",
+    "resolution": "4K",
+    "style_keywords": [
+      "Q版",
+      "历史课件",
+      "书肆墨香"
+    ],
+    "teaching_goal": "了解北京图书业的发展脉络与城市文化的关系",
+    "knowledge_points": [
+      "琉璃厂书肆",
+      "商务印书馆与中华书局",
+      "近现代出版业",
+      "书香城市建设"
+    ]
+  }
 ]

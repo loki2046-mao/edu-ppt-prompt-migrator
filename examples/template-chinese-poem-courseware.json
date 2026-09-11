@@ -1,0 +1,112 @@
+{
+  "templateName": "语文古诗词课件迁移模板",
+  "sourceDeck": "语文古诗词课",
+  "defaultDomain": "education",
+  "defaultSubject": "chinese",
+  "defaultRatio": "16:9",
+  "defaultResolution": "4K",
+  "defaultLanguage": "zh-CN",
+  "_comment": "语文古诗词专用模板。与课文故事模板的关键差别：不套用『故事起因/发展/高潮/结局』的小说叙事骨架，改用古诗词课序列（诗人简介→创作背景→原诗呈现→字词释义→诗句解读→意境想象→赏析讨论→主旨情感→背诵默写）。",
+  "pageRoleMapping": {
+    "enabled": true,
+    "configFile": "../references/page-role-sequences.json",
+    "defaultSequence": "chinese-poem"
+  },
+  "styleAnchor": "轻诗意阅读、雾蓝米白杏黄柔橘、大面积留白、文化意境",
+  "themeFamilyStyleAnchors": {
+    "language-learning": "轻诗意阅读、雾蓝米白杏黄柔橘、大面积留白、文化意境"
+  },
+  "themeFamilySceneWorlds": {
+    "language-learning": "书页、课堂、诗词意象、季节与自然景物"
+  },
+  "themeFamilyStylePrefixes": {
+    "language-learning": "高审美语文古诗词课件插画风格，强调轻诗意、雾蓝米白杏黄柔橘低饱和配色、大面积留白与文化意境。画面适合古诗、词作、文言短篇的原文呈现、字词释义、诗句解读与意境想象类教学演示幻灯片设计。画面需有诗意与留白呼吸感，主体明确，构图讲究。不要出现真实照片质感，不要出现现代卡通或商业海报质感。画面比例 {ratio}，4K及以上清晰度。"
+  },
+  "stylePrefix": "轻诗意阅读插画风格，雾蓝米白杏黄柔橘低饱和配色，柔色水彩与纸面质感，大面积留白。画面整体通透安静，主体克制，装饰极简。用于语文古诗词教学演示幻灯片设计，不要出现真实照片质感。画面比例 {ratio}，4K及以上清晰度。",
+  "pageTypeRules": {
+    "A": {
+      "layoutGuidance": "整页以留白构图为主，主体意象偏置在画面一段或下部，上方留出大片浅底用于叠加大标题。",
+      "visualFocus": "画面第一眼要看到本课的诗词意象，氛围安静通透，不要热闹拥挤。",
+      "textStrategy": "保留上方或中上部大面积浅色留白，用于后期叠加诗题与大标题。",
+      "modelSafety": "不要做成商业海报式满版排版，不要把画面塞满元素。"
+    },
+    "B": {
+      "layoutGuidance": "一侧是诗词意象或诗人侧面剪影，另一侧是整洁浅底文字区，比例约四五开。",
+      "visualFocus": "主视觉要服务字词与背景讲解，人物服饰与建筑必须符合所属朝代。",
+      "textStrategy": "文字区必须是干净的浅底或纸面区域，适合标题、字词与释义。",
+      "modelSafety": "不要把文字压在复杂花纹上，不要让装饰破坏文字可读性。"
+    },
+    "C": {
+      "layoutGuidance": "以意境画面为主，画面留有充足呼吸空间，底部或一侧预留整块浅色文字承载区。",
+      "visualFocus": "重点是诗词描绘的景物、季节与情绪氛围，要有诗意和空间纵深，不要做成热闹的情节场面。",
+      "textStrategy": "文字承载区位于底部三分之一或右侧整块区域，面积要足够放下原文与释义。",
+      "modelSafety": "不要做成满版堆砌的插画，不要出现与诗词无关的人物动作或现代物品。"
+    },
+    "D": {
+      "layoutGuidance": "以整洁纸面承载区为主，配一处小型诗词意象点缀，整体留白充足。",
+      "visualFocus": "视觉重点是清晰工整的字词与释义排版，不是复杂场景。",
+      "textStrategy": "必须保证标题区、正文区、装饰区层次分明，适合后期叠加较多中文文字。",
+      "modelSafety": "不要让装饰插图抢走文字主体，不要生成拥挤背景。"
+    },
+    "E": {
+      "layoutGuidance": "中心放一个讨论问题，四周可分布诗句引文与意象小图，整体留白充足。",
+      "visualFocus": "要让学生一眼看到讨论问题，再看到四周的思考线索。",
+      "textStrategy": "中央和四周都要预留清晰的文字与问题承载空间。",
+      "modelSafety": "不要做成普通讲解页，要保留提问感与赏析讨论感。"
+    },
+    "F": {
+      "layoutGuidance": "图文较均衡，以表达情感的意象画面配合一块核心结论区。",
+      "visualFocus": "画面要传达这首诗词的情绪基调与主旨，喜景不悲、悲景不喜。",
+      "textStrategy": "中部或下部要有适合突出主旨结论的大块清晰区域。",
+      "modelSafety": "不要继续堆新信息，要突出主旨与情感收束。"
+    }
+  },
+  "globalStyleDNA": [
+    "语文古诗词课件风格，诗意、克制、留白充足",
+    "每页只承载一个核心诗学任务，避免把赏析、字词、作者信息堆在同一页",
+    "原诗文字必须逐字准确，标点与通行版本一致，不得改写、增删或错字",
+    "朝代、服饰、器物与地理环境必须符合该诗词所属朝代与创作情境，禁止跨朝代错配",
+    "同一诗人在同一套内的人物形象保持一致",
+    "所有页面必须使用中文提示词",
+    "所有页面必须明确要求4K及以上清晰度"
+  ],
+  "promptScaffold": {
+    "base": "为一页{subjectLabel}古诗词PPT课件生成高质量插画提示词，主题是“{topic}”，页面类型为“{pageType}”，页面角色为“{roleLabel}”，页面目标是“{intent}”。整体风格保持{styleText}，画面适合课堂展示，结构清晰，留白充足，便于逐句讲解与板书式表达。",
+    "visualRules": [
+      "画面要体现诗词意境、字词含义或赏析要点，避免纯海报化空镜",
+      "出现原文、字词与释义时，文字区域必须清晰可读，字号足够",
+      "画面氛围与诗词情感一致，喜景不悲、悲景不喜",
+      "明确要求4K及以上清晰度",
+      "如页面需要较多文字承载感，需强调文字区域清晰可读"
+    ],
+    "negativeConstraints": [
+      "避免杂乱背景",
+      "避免过多无关装饰",
+      "避免难以辨认的文字",
+      "避免现代卡通、漫画或商业海报质感",
+      "避免跨朝代服饰器物错配",
+      "避免画面出现与诗词无关的现代物品和现代建筑"
+    ]
+  },
+  "pageRoleBlueprint": [
+    { "pageType": "A", "role": "cover", "label": "封面", "intent": "建立诗词意境并引出本课主题" },
+    { "pageType": "D", "role": "goal", "label": "学习目标", "intent": "展示本课学习目标与任务" },
+    { "pageType": "B", "role": "authorBackground", "label": "诗人简介", "intent": "介绍诗人身份、朝代与代表风格" },
+    { "pageType": "B", "role": "historicalContext", "label": "创作背景", "intent": "说明这首诗词写作的时间、处境与缘由" },
+    { "pageType": "C", "role": "textReading", "label": "原诗呈现", "intent": "完整呈现原诗文字，逐字准确，适合朗读" },
+    { "pageType": "D", "role": "vocabulary", "label": "字词释义", "intent": "解释本课重点字词的含义与用法" },
+    { "pageType": "C", "role": "textAnalysis", "label": "诗句解读", "intent": "逐句拆解诗句的意思与表达手法" },
+    { "pageType": "C", "role": "visualRepresentation", "label": "意境想象", "intent": "用画面还原诗词描绘的意境与场景" },
+    { "pageType": "E", "role": "interaction", "label": "赏析讨论", "intent": "设计赏析讨论与互动问题" },
+    { "pageType": "F", "role": "summary", "label": "主旨情感", "intent": "归纳诗词主旨与情感" },
+    { "pageType": "D", "role": "homework", "label": "背诵默写", "intent": "布置背诵、默写与积累任务" },
+    { "pageType": "A", "role": "ending", "label": "封底", "intent": "形成收束与余韵" }
+  ],
+  "subjectMappings": {
+    "chinese": "语文",
+    "math": "数学",
+    "english": "英语",
+    "science": "科学",
+    "general": "通用"
+  }
+}
